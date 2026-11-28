@@ -1,0 +1,124 @@
+{
+ "versao": "2026.11-ed2",
+ "missoes": [
+  {
+   "n": 1,
+   "nome": "O Espelho",
+   "titulo": "Um bom espelho não mente",
+   "texto": "Toda empresa vive em duas versões: a do PowerPoint, que o dono apresenta, e a de terça-feira de manhã, que acontece quando ele não está na sala. A distância entre as duas é o tamanho exato do trabalho que ainda falta.",
+   "missao": "Faça o Diagnóstico da Excelência pensando na operação sem você.",
+   "passos": [
+    "Dê nota às sessenta e três afirmações, no Apêndice I do livro ou em cloone.app",
+    "Peça ao time as mesmas notas e marque onde vocês discordam",
+    "Some as notas por engrenagem e abra uma ação com dono, prazo e prova para a mais fraca"
+   ],
+   "prova": "As sete notas e a ação da engrenagem mais fraca, com dono e prazo.",
+   "abre": "a Rotina",
+   "duracao": "duas semanas",
+   "capitulo": "Apêndice I",
+   "imagem": "/cartas/missao-1.webp"
+  },
+  {
+   "n": 2,
+   "nome": "O Herói",
+   "titulo": "Cada chamado é um diagnóstico",
+   "texto": "Uma operação que só funciona porque alguém está sempre apagando incêndio não tem um sistema: tem um herói. O herói atende, resolve e desliga. O engenheiro também resolve e, antes de guardar o capacete, anota o que aquele chamado revelou.",
+   "missao": "Por duas semanas, resolva e anote cada problema que subir até você.",
+   "passos": [
+    "Anote cada chamado: o que era e quem chamou",
+    "Marque o que faltou: alçada, padrão, régua ou ação",
+    "Transforme o mais repetido em ação com dono, prazo e prova"
+   ],
+   "prova": "A lista do período e a ação do mais repetido, com dono e prazo.",
+   "abre": "a Equipe",
+   "duracao": "duas semanas",
+   "capitulo": 14,
+   "imagem": "/cartas/missao-2.webp"
+  },
+  {
+   "n": 3,
+   "nome": "O Circuito",
+   "titulo": "O sistema não é lista, é circuito",
+   "texto": "Um cliente reclama que o pedido chegou errado. Numa empresa que funciona como lista, alguém pede desculpas, reenvia o produto e o assunto morre, até voltar na semana seguinte. Num circuito, a reclamação mostra o padrão que falhou, a auditoria confere, a ação corrige e a rotina incorpora.",
+   "missao": "Pegue uma reclamação desta semana e faça-a atravessar o motor inteiro.",
+   "passos": [
+    "Ache o padrão que falhou e confira se o caso é isolado",
+    "Abra a ação, com dono, prazo e prova, e ponha a correção na rotina",
+    "Avise o cliente do que mudou"
+   ],
+   "prova": "A ação aberta, a tarefa nova na rotina e quantas vezes o erro voltou desde a correção.",
+   "abre": "o Cliente",
+   "duracao": "duas semanas",
+   "capitulo": 6,
+   "imagem": "/cartas/missao-3.webp"
+  },
+  {
+   "n": 4,
+   "nome": "O Sistema",
+   "titulo": "Pare de procurar o culpado: conserte o sistema",
+   "texto": "Um pagamento não foi feito? Talvez faltasse uma rotina para validar o que está pendente. A pergunta muda de “quem esqueceu?” para “como o sistema permitiu que isso acontecesse?”",
+   "missao": "Pegue o erro que mais se repetiu no último mês e mude o processo, não a pessoa.",
+   "passos": [
+    "Conte a história do erro sem dizer o nome de ninguém",
+    "Ache o ponto em que o processo deixou o erro passar",
+    "Crie a trava (conferência, padrão ou rotina), com dono e prazo"
+   ],
+   "prova": "A trava rodando, com registro de cada uso.",
+   "abre": "as Ações",
+   "duracao": "duas semanas",
+   "capitulo": 3,
+   "imagem": "/cartas/missao-4.webp"
+  },
+  {
+   "n": 5,
+   "nome": "Os Minutinhos",
+   "titulo": "Só uns minutinhos custam caro",
+   "texto": "Numa frota de cento e vinte caminhões, ninguém via problema em “só uns minutinhos” de motor ligado no pátio. Somados, eram vinte e um minutos por dia, por caminhão: perto de quarenta mil litros de diesel por ano, queimados sem sair do pátio. Toda empresa tem os seus minutinhos.",
+   "missao": "Percorra um processo do começo ao fim como se fosse o seu primeiro dia.",
+   "passos": [
+    "Escolha um processo que rode muitas vezes por dia",
+    "Anote cada espera e quanto tempo ela leva",
+    "Some as esperas e abra uma ação, com dono, prazo e prova, para a maior"
+   ],
+   "prova": "O processo desenhado, as esperas somadas e a ação da maior, com dono e prazo.",
+   "abre": "o Padrão",
+   "duracao": "duas semanas",
+   "capitulo": 1,
+   "imagem": "/cartas/missao-5.webp"
+  },
+  {
+   "n": 6,
+   "nome": "O Desvio",
+   "titulo": "O desvio aparece no processo antes do número",
+   "texto": "Os sinais estão à vista: o checklist sem conferência, a auditoria empurrada há semanas, o “ele já sabe” sobre uma tarefa crítica. Nenhum deles aparece no relatório financeiro.",
+   "missao": "Em duas semanas, reúna um sinal de desvio visto por cada pessoa da equipe.",
+   "passos": [
+    "Peça a cada pessoa um sinal, com foto, sem nome",
+    "Na reunião, escolha com a equipe o sinal mais perigoso",
+    "Transforme o escolhido em ação: dono, prazo e prova"
+   ],
+   "prova": "Um sinal por pessoa e o mais perigoso virado em ação com dono e prazo.",
+   "abre": "a Auditoria",
+   "duracao": "duas semanas",
+   "capitulo": 2,
+   "imagem": "/cartas/missao-6.webp"
+  },
+  {
+   "n": 7,
+   "nome": "O Engenheiro",
+   "titulo": "Presença nos ritos, não nas urgências",
+   "texto": "O herói deixa o grito da urgência montar a semana dele. O engenheiro protege na própria agenda o que manda proteger na dos outros: a reunião diária, a de gestão, o um a um, a auditoria, a do trimestre. Ele está nos cinco, por disciplina.",
+   "missao": "Marque na agenda os ritos que caem nas próximas duas semanas e esteja em todos.",
+   "passos": [
+    "Ponha cada rito no calendário, com dia e hora fixos",
+    "Na reunião de gestão, comece sempre pelas ações atrasadas",
+    "Saia de cada rito com os impedimentos em ações com dono e prazo, não com você"
+   ],
+   "prova": "A agenda das duas semanas e as ações que cada rito gerou.",
+   "abre": "a Meta",
+   "duracao": "duas semanas",
+   "capitulo": 14,
+   "imagem": "/cartas/missao-7.webp"
+  }
+ ]
+}

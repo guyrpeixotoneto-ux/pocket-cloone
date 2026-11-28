@@ -1,0 +1,1070 @@
+{
+ "versao": "2026.11-ed2",
+ "edicao": 2,
+ "cartas": [
+  {
+   "id": "rotina-01",
+   "engrenagem": "rotina",
+   "n": 1,
+   "titulo": "O gargalo era o dono",
+   "texto": "Nas férias do dono, o telefone tocou: um caminhão parado esperava autorização para trocar uma bateria de oitocentos reais. A carga valia centenas de milhares de reais. Ninguém decidiu: nenhuma regra dizia quem podia. O caminhão não parou pela bateria; parou porque a empresa dependia do dono.",
+   "pergunta": "Quantas decisões pequenas esperaram por você esta semana?",
+   "destaque": "esperaram por você",
+   "capitulo": 7,
+   "porque": "O gargalo raramente é a peça ou a pessoa: é a empresa depender do dono para decidir. Cada decisão pequena que espera por você é uma regra que ainda não foi escrita.",
+   "comoAplicar": [
+    "Anote, por uma semana, cada decisão que sobe até você",
+    "Marque as que se repetem",
+    "Vire cada uma em regra: quem decide, até quanto, em quanto tempo",
+    "Publique a regra para quem executa e conte de novo na semana seguinte"
+   ],
+   "erroComum": "Escrever a regra e não publicá-la para quem executa: ela existe no papel, mas a decisão continua subindo, porque ninguém no balcão sabe que pode decidir.",
+   "imagem": "/cartas/rotina-01.webp"
+  },
+  {
+   "id": "rotina-02",
+   "engrenagem": "rotina",
+   "n": 2,
+   "titulo": "Funcionário sai; a função continua",
+   "texto": "Diga “essa é a rotina da Marina” e você amarrou a empresa a ela: no dia em que ela sair, a rotina vai junto. Diga “essa é a rotina de quem abre a loja” e tanto faz quem abre: a Marina hoje, o Caio amanhã. A rotina fica.",
+   "pergunta": "Qual rotina da empresa está no nome de uma pessoa, não de um cargo?",
+   "destaque": "não de um cargo",
+   "capitulo": 7,
+   "porque": "Quando a rotina mora no nome de uma pessoa, ela vai embora com ela: nas férias, na doença, na demissão. Com a rotina presa ao cargo, a pessoa pode sair, ser promovida ou faltar sem deixar buraco.",
+   "comoAplicar": [
+    "Liste as rotinas que hoje têm nome de pessoa",
+    "Reescreva cada uma no nome do cargo",
+    "Escreva o passo a passo junto da tarefa",
+    "Peça a outra pessoa do mesmo cargo que execute só pelo que está escrito"
+   ],
+   "erroComum": "Trocar o nome da pessoa pelo do cargo e esquecer o passo a passo: o cargo herda a tarefa, mas o jeito de fazer continua só na cabeça de quem saiu.",
+   "imagem": "/cartas/rotina-02.webp"
+  },
+  {
+   "id": "rotina-03",
+   "engrenagem": "rotina",
+   "n": 3,
+   "titulo": "Nenhuma rotina existe por si mesma",
+   "texto": "Muita empresa vê desordem e cria uma reunião, uma planilha, um grupo de WhatsApp: parece gestão, mas é só mais confusão. Toda rotina precisa revelar uma realidade, proteger de um risco ou melhorar um resultado. Sem isso, é burocracia.",
+   "pergunta": "Qual reunião fixa da sua semana não revela, não protege nem melhora nada?",
+   "destaque": "não protege nem melhora nada",
+   "capitulo": 7,
+   "porque": "Rotina sem finalidade é burocracia com horário marcado: consome a semana e não muda nada. Cortar o que não revela, não protege e não melhora devolve tempo para o que evita incêndio.",
+   "comoAplicar": [
+    "Liste as reuniões, planilhas e grupos fixos da semana",
+    "Para cada um, responda: revela, protege ou melhora o quê?",
+    "Elimine os que não respondem nenhuma das três",
+    "Em um mês, corte de novo o que não moveu nenhum número"
+   ],
+   "erroComum": "Cortar uma reunião e criar outra no lugar, só para ninguém achar que a gestão sumiu. Menos rotina, com finalidade, vale mais.",
+   "imagem": "/cartas/rotina-03.webp"
+  },
+  {
+   "id": "rotina-04",
+   "engrenagem": "rotina",
+   "n": 4,
+   "titulo": "Combinado é regra; dia é fato",
+   "texto": "Toda rotina tem duas partes. O combinado é a regra: conferir o caixa todo dia, ao fechar, pelo gerente de turno, com foto. O dia é o que de fato aconteceu: quem fez, quando, com que prova. Registrado o dia, nasce a aderência: a proporção entre previsto e acontecido.",
+   "pergunta": "Da sua rotina mais crítica, quanto do previsto neste mês aconteceu com prova?",
+   "destaque": "aconteceu com prova",
+   "capitulo": 7,
+   "porque": "A aderência é o primeiro número que dói numa empresa que se acha organizada: não pergunta se a equipe concorda com a rotina, pergunta se ela aconteceu. E só vale com prova.",
+   "comoAplicar": [
+    "Escolha a rotina mais crítica da operação",
+    "Registre, todo dia, se aconteceu e com que prova",
+    "No fim do mês, divida o realizado pelo previsto",
+    "Acompanhe a curva semana a semana, não só a foto do mês"
+   ],
+   "erroComum": "Exigir cem por cento todo mês: a equipe aprende que a verdade custa caro e passa a declarar o que não fez. Comece com oitenta por cento e cobre a tendência.",
+   "imagem": "/cartas/rotina-04.webp"
+  },
+  {
+   "id": "rotina-05",
+   "engrenagem": "rotina",
+   "n": 5,
+   "titulo": "O grito sempre vence o sussurro",
+   "texto": "Todo dia convivem dois tipos de trabalho. Um grita: o cliente irritado, a máquina quebrada, o pedido urgente. O outro sussurra: conferir o caixa, checar o estoque, ligar para o cliente que esperava retorno. Ninguém liga desesperado para lembrar você de conferir o estoque. O sussurro fica para depois.",
+   "pergunta": "Qual urgência desta semana era uma conferência que ninguém fez?",
+   "destaque": "conferência que ninguém fez",
+   "capitulo": 7,
+   "porque": "O trabalho que sussurra ninguém cobra desesperado, então fica para quando sobrar tempo, e nunca sobra. A conferência que ninguém fez hoje é o incêndio de amanhã.",
+   "comoAplicar": [
+    "Liste os incêndios das últimas duas semanas",
+    "Ligue cada um à conferência que teria evitado",
+    "Dê a cada conferência horário fixo e cargo",
+    "Em duas semanas, veja se o incêndio voltou"
+   ],
+   "erroComum": "Ligar a urgência à conferência que faltou e não dar horário a ela: a conferência vira promessa e o incêndio volta.",
+   "imagem": "/cartas/rotina-05.webp"
+  },
+  {
+   "id": "rotina-06",
+   "engrenagem": "rotina",
+   "n": 6,
+   "titulo": "A evidência protege quem trabalha direito",
+   "texto": "“Pode deixar que já foi feito” é uma frase sem lastro e, quando se descobre que não foi, o estrago já aconteceu. Uma operação madura só dá certas rotinas por concluídas com evidência: a foto do salão limpo, o print do relatório. Sem ela, “feito” é só palavra.",
+   "pergunta": "Que rotina daqui vive de “já foi feito”, sem nenhuma prova?",
+   "destaque": "sem nenhuma prova",
+   "capitulo": 7,
+   "porque": "A prova não é desconfiança: é saber, em vez de só acreditar. E protege quem trabalha direito, porque separa, à vista de todos, quem faz de quem diz que faz.",
+   "comoAplicar": [
+    "Escolha as rotinas em que um “não foi feito” sai caro",
+    "Defina a prova de cada uma: foto, print ou número",
+    "Só dê por concluída a rotina que tiver a prova",
+    "Ao fim da semana, conte quantas rotinas ficaram sem prova"
+   ],
+   "erroComum": "Virar cronômetro: cobrar os vinte minutos de atraso em vez da tarefa que caiu um dia inteiro. Isso transforma a prova em perseguição e mata a confiança.",
+   "imagem": "/cartas/rotina-06.webp"
+  },
+  {
+   "id": "rotina-07",
+   "engrenagem": "rotina",
+   "n": 7,
+   "titulo": "O jeito certo viaja com a tarefa",
+   "texto": "Muito erro não é má vontade, é desconhecimento: ninguém mostrou o jeito certo, ou mostrou uma vez, no dia da contratação. Uma rotina séria carrega o passo a passo: “conferir o caixa” vem com contar, conferir no sistema, registrar a diferença e fotografar. Assim, o novato acerta no primeiro dia.",
+   "pergunta": "Qual tarefa da casa só sai certa com o veterano de turno?",
+   "destaque": "com o veterano de turno",
+   "capitulo": 7,
+   "porque": "O veterano acerta porque guarda o passo a passo na memória. Escrito junto da tarefa, esse saber sobrevive às férias, à troca de turno e à saída dele.",
+   "comoAplicar": [
+    "Escolha a tarefa que só o veterano faz bem",
+    "Peça a ele que a faça enquanto você anota cada passo",
+    "Prenda o passo a passo à tarefa, onde ela é feita",
+    "Teste com um novato e corrija onde ele tropeçar"
+   ],
+   "erroComum": "Mostrar o jeito certo uma vez, no dia da contratação, no meio de outras trinta informações, e esperar que a pessoa lembre meses depois.",
+   "imagem": "/cartas/rotina-07.webp"
+  },
+  {
+   "id": "rotina-08",
+   "engrenagem": "rotina",
+   "n": 8,
+   "titulo": "Hora marcada tira a tarefa da sorte",
+   "texto": "Duas padarias. Numa, conferir a validade acontece “quando dá tempo”, e um dia o cliente leva pão vencido. Na outra, acontece todo dia às 7h, por quem assume o turno. A segunda não tem gente melhor: só tirou a tarefa da sorte e a pôs no relógio.",
+   "pergunta": "Quantas rotinas daqui ainda dependem de alguém lembrar?",
+   "destaque": "dependem de alguém lembrar",
+   "capitulo": 7,
+   "porque": "Tarefa que depende de alguém lembrar disputa a atenção com cem urgências e perde. Presa a um horário fixo, ela para de exigir decisão: o relógio vira o gatilho.",
+   "comoAplicar": [
+    "Liste o que hoje acontece “quando dá tempo”",
+    "Dê a cada uma um momento fixo: dia, hora ou evento",
+    "Amarre ao cargo de quem está no turno",
+    "Não cancele nem empurre a tarefa na primeira semana"
+   ],
+   "erroComum": "Marcar o horário e abrir exceção logo na primeira semana: a inconsistência repetida também vira cultura, a do “se der”.",
+   "imagem": "/cartas/rotina-08.webp"
+  },
+  {
+   "id": "equipe-01",
+   "engrenagem": "equipe",
+   "n": 1,
+   "titulo": "Insubstituível é risco disfarçado de sorte",
+   "texto": "A melhor funcionária chegava antes, saía depois e resolvia o que ninguém resolvia. Quando algo dava errado, a frase do dono era sempre “chama ela”. Um dia ela avisou que ia sair. Junto iam os padrões que só ela conhecia e os clientes que só confiavam nela.",
+   "pergunta": "Quem, se pedisse demissão amanhã, levaria junto um pedaço da operação?",
+   "destaque": "levaria junto um pedaço",
+   "capitulo": 8,
+   "porque": "Quem resolve tudo sozinho parece sorte, mas é o maior risco da empresa: o que só essa pessoa sabe vai embora com ela. O nome que vem à cabeça mostra onde falta sistema.",
+   "comoAplicar": [
+    "Escreva o nome de quem levaria um pedaço da operação",
+    "Liste os padrões, clientes e processos que só ela domina",
+    "Escreva cada padrão e dê um dono a cada processo",
+    "Passe uma semana sem dizer “chama ela” e anote onde travou"
+   ],
+   "erroComum": "Tratar a dependência como sorte e lealdade, e só escrever o que a pessoa sabe no dia em que ela senta na sua frente e avisa que vai sair.",
+   "imagem": "/cartas/equipe-01.webp"
+  },
+  {
+   "id": "equipe-02",
+   "engrenagem": "equipe",
+   "n": 2,
+   "titulo": "Líder se forma em casa, não vem pronto",
+   "texto": "Na varejista Magazine Luiza, o cartão de visita não traz cargo: do caixa ao diretor, o título impresso é “vendedor”. Ali, o gerente de amanhã quase sempre foi o vendedor de ontem. A função do líder não é ser o melhor jogador, é montar um time que vença sem ele.",
+   "pergunta": "Quem da linha de frente você está preparando para uma cadeira de gestão?",
+   "destaque": "você está preparando",
+   "capitulo": 8,
+   "porque": "Líder que chega pronto de fora não conhece a casa. Quando o gerente de amanhã é formado na linha de frente de hoje, o time aprende a vencer sem depender de um só jogador.",
+   "comoAplicar": [
+    "Escolha alguém da linha de frente com jeito para gestão",
+    "Entregue a essa pessoa uma responsabilidade de gestor, com prazo",
+    "Acompanhe as decisões dela toda semana, sem decidir por ela",
+    "Revise a entrega na data combinada e amplie o escopo"
+   ],
+   "erroComum": "Confundir liderar com ser o melhor jogador: o dono resolve tudo, decide tudo, está em tudo, e ninguém da linha de frente ganha espaço para aprender a gerir.",
+   "imagem": "/cartas/equipe-02.webp"
+  },
+  {
+   "id": "equipe-03",
+   "engrenagem": "equipe",
+   "n": 3,
+   "titulo": "Descrição de cargo não diz o que entregar",
+   "texto": "A descrição de cargo costuma dizer o que a pessoa faz: “responsável pelo atendimento ao cliente, pela organização do setor e pelo apoio ao gestor”. Não diz o que a cadeira precisa entregar, com número e prazo. Cada um rema para um lado: ninguém disse para onde o barco vai.",
+   "pergunta": "Quem do seu time não consegue dizer sozinho se teve um bom mês?",
+   "destaque": "não consegue dizer sozinho",
+   "capitulo": 8,
+   "porque": "Se a pessoa precisa perguntar ao gestor se foi bem, a cadeira só tem uma lista de atividades. Com resultados escritos, com número e prazo, ela lê o próprio placar e sabe sozinha.",
+   "comoAplicar": [
+    "Escolha a cadeira que mais pesa no resultado",
+    "Escreva a missão dessa cadeira numa única linha",
+    "Defina os resultados esperados com número, prazo e fonte",
+    "Pergunte a quem ocupa a cadeira se teve um bom mês"
+   ],
+   "erroComum": "Reescrever a descrição de cargo com palavras novas e manter os adjetivos: enquanto o critério não vira número com fonte, ninguém consegue dizer se foi bem.",
+   "imagem": "/cartas/equipe-03.webp"
+  },
+  {
+   "id": "equipe-04",
+   "engrenagem": "equipe",
+   "n": 4,
+   "titulo": "Um dono para cada cadeira",
+   "texto": "Desenhe a empresa como um mapa de cadeiras: cada cargo com um punhado de responsabilidades e uma única pessoa respondendo por ele. O mapa revela três doenças: alguém sentado em cadeiras demais, o herói prestes a quebrar; uma área inteira sem responsável; e a mesma responsabilidade em duas cadeiras.",
+   "pergunta": "Que responsabilidade está hoje em duas cadeiras, ou em nenhuma?",
+   "destaque": "ou em nenhuma",
+   "capitulo": 8,
+   "porque": "Quando a tarefa é “de todo mundo”, ela não é de ninguém, e o erro termina em “achei que era com o outro”. O mapa de cadeiras mostra o buraco e a sobreposição.",
+   "comoAplicar": [
+    "Desenhe o mapa de cadeiras da empresa numa folha",
+    "Escreva em cada cadeira um punhado de responsabilidades",
+    "Marque o que aparece em duas cadeiras ou em nenhuma",
+    "Nomeie um único dono para cada uma e publique o mapa"
+   ],
+   "erroComum": "Desenhar o mapa e deixar a responsabilidade dividida “entre os dois”: o “achei que era com o outro” continua, agora no papel.",
+   "imagem": "/cartas/equipe-04.webp"
+  },
+  {
+   "id": "equipe-05",
+   "engrenagem": "equipe",
+   "n": 5,
+   "titulo": "Gente se avalia em dois eixos separados",
+   "texto": "Decidir sobre gente no feeling ensina ao time que se cresce agradando. Cada pessoa é avaliada pelo resultado que entrega e pelo quanto vive a cultura. Antes de promover alguém, imagine que essa pessoa anuncia a saída para um concorrente. Se a reação é alívio, a decisão já está tomada.",
+   "pergunta": "Na última promoção daqui, que fato provou que a pessoa vive a cultura?",
+   "destaque": "que fato provou",
+   "capitulo": 8,
+   "porque": "Promover só pelo número ensina que aqui se cresce agradando ou atropelando. Resultado e cultura se avaliam separados, e a nota de cultura só vale com um fato que prove o comportamento.",
+   "comoAplicar": [
+    "Avalie resultado e cultura em notas separadas",
+    "Pontue a cultura com zero, um ou três, por comportamento",
+    "Exija, para cada nota, a situação que a prova",
+    "Aplique o Teste do Guardião e marque a data de revisão"
+   ],
+   "erroComum": "Encantar-se com quem bate a meta atropelando os padrões: o número brilha por alguns meses, até virar quebra, retrabalho e reclamação. É empréstimo do futuro.",
+   "imagem": "/cartas/equipe-05.webp"
+  },
+  {
+   "id": "equipe-06",
+   "engrenagem": "equipe",
+   "n": 6,
+   "titulo": "Escuta com medo só capta o que agrada",
+   "texto": "Ninguém olha no olho do dono e diz “a liderança aqui é injusta”. O funcionário sorri, diz que está tudo bem e sai seis meses depois. Quando o Google estudou suas equipes, o fator número um não foi talento: foi poder dizer a verdade, discordar e admitir erro sem perigo.",
+   "pergunta": "De quem da equipe você ouviu a última verdade incômoda?",
+   "destaque": "última verdade incômoda",
+   "capitulo": 8,
+   "porque": "Ninguém diz uma verdade incômoda ao dono se isso parecer perigoso. Se você não lembra da última, o time não está satisfeito: está calado, e a sua escuta só capta o que agrada.",
+   "comoAplicar": [
+    "Rode uma pesquisa de clima anônima de verdade",
+    "Inclua a pergunta: de zero a dez, recomendaria trabalhar aqui?",
+    "Responda em público a cada crítica, dizendo o que vai mudar",
+    "Repita a escuta num ritmo fixo e compare o saldo"
+   ],
+   "erroComum": "Fazer a pesquisa de clima uma vez por ano e tratá-la como evento: vira teatro, e a verdade continua chegando só na carta de demissão.",
+   "imagem": "/cartas/equipe-06.webp"
+  },
+  {
+   "id": "equipe-07",
+   "engrenagem": "equipe",
+   "n": 7,
+   "titulo": "Reconhecimento no vácuo não ensina nada",
+   "texto": "“Parabéns, você é um bom funcionário” é elogio genérico que evapora. “Quero reconhecer você porque, quando o insumo faltou, você se antecipou e renegociou o prazo antes de o cliente perceber, e isso é agir como dono” muda tudo. O segundo nomeia o feito e o valor por trás dele.",
+   "pergunta": "No último elogio que você fez, qual comportamento exato você nomeou?",
+   "destaque": "qual comportamento exato",
+   "capitulo": 8,
+   "porque": "Elogio genérico agrada e evapora. Quando você nomeia o comportamento exato e o valor por trás dele, o elogio vira uma aula pública, e o comportamento certo passa a se repetir.",
+   "comoAplicar": [
+    "Anote um comportamento concreto que você quer ver de novo",
+    "Elogie dizendo o que a pessoa fez e qual valor viveu",
+    "Abra espaço para os colegas se reconhecerem entre si",
+    "Confira no mês seguinte se o comportamento se repetiu"
+   ],
+   "erroComum": "Premiar o bombeiro que apaga o incêndio com brilho na frente de todos, em vez de quem cumpre o combinado no prazo e faz o incêndio nunca acontecer.",
+   "imagem": "/cartas/equipe-07.webp"
+  },
+  {
+   "id": "equipe-08",
+   "engrenagem": "equipe",
+   "n": 8,
+   "titulo": "Pressa de uma semana custa seis meses",
+   "texto": "Com pressa numa vaga de TI, o dono contratou no faro: “eu já contratei tanta gente boa que o meu instinto já está pronto”. Foi uma das piores contratações que fez. A pressa que poupa uma semana costuma custar seis meses. Um sistema define antes o que o cargo exige.",
+   "pergunta": "Qual foi a última contratação aqui decidida no faro?",
+   "destaque": "decidida no faro",
+   "capitulo": 8,
+   "porque": "O faro de quem contrata engana mais justamente quando se sente treinado. Definir antes o que o cargo exige transforma a entrevista em verificação, e o erro, quando vem, ensina por quê.",
+   "comoAplicar": [
+    "Antes de abrir a vaga, liste o que o cargo exige",
+    "Escreva o que separa um bom de um ótimo nessa cadeira",
+    "Dê nota separada a cada critério e só some no fim",
+    "Quando errar, compare a contratação com os mesmos critérios"
+   ],
+   "erroComum": "Confiar no “eu bato o olho e sei” porque já contratou muita gente boa: pressa somada a excesso de confiança no instinto é a combinação mais perigosa.",
+   "imagem": "/cartas/equipe-08.webp"
+  },
+  {
+   "id": "cliente-01",
+   "engrenagem": "cliente",
+   "n": 1,
+   "titulo": "A empresa que passa a olhar para dentro",
+   "texto": "Empresas extraordinárias não existem para vender, e sim para gerar valor: a venda é consequência. No começo, o fundador conhece cada cliente pelo nome. Aí a empresa cresce, ganha departamentos, indicadores e reuniões, e passa a olhar para dentro sem perceber.",
+   "pergunta": "Das horas da sua semana, quantas foram para algo que um cliente pediu?",
+   "destaque": "algo que um cliente pediu",
+   "capitulo": 9,
+   "porque": "Quando a empresa cresce, reuniões, relatórios e aprovações enchem a semana e continuariam iguais mesmo sem nenhum cliente. Contar as horas mostra se você está gerando valor ou só está ocupado.",
+   "comoAplicar": [
+    "Anote, por uma semana, cada bloco de horas da sua agenda",
+    "Marque os blocos que nasceram de um pedido de cliente",
+    "Pergunte dos demais: continuariam iguais sem nenhum cliente?",
+    "Corte ou encurte um desses blocos e conte de novo"
+   ],
+   "erroComum": "Contar as horas e não cortar nada: a planilha mostra que a semana gira para dentro, e na outra semana as mesmas reuniões continuam lá.",
+   "imagem": "/cartas/cliente-01.webp"
+  },
+  {
+   "id": "cliente-02",
+   "engrenagem": "cliente",
+   "n": 2,
+   "titulo": "Dá para fazer direito a coisa errada",
+   "texto": "O banheiro pode estar no checklist e o cliente achá-lo sujo. A nota mede o que o cliente diz; a auditoria e o cliente oculto, que visita como cliente comum, mostram o que a operação faz. Checklist em dia com cliente reclamando é a coisa errada feita direito.",
+   "pergunta": "Que item do seu checklist está em dia, mas o cliente ainda reclama dele?",
+   "destaque": "o cliente ainda reclama dele",
+   "capitulo": 9,
+   "porque": "O checklist mede pela sua régua, de dentro para fora. Quando o item está em dia e o cliente reclama mesmo assim, o problema não está na execução: está no padrão que você escreveu.",
+   "comoAplicar": [
+    "Liste os itens do checklist cumpridos na última auditoria",
+    "Cruze cada um com as reclamações do mesmo período",
+    "Reescreva o padrão do item que aparece nas duas listas",
+    "Mande um cliente oculto conferir o item reescrito"
+   ],
+   "erroComum": "Cobrar mais rigor da equipe no item que já está sendo cumprido: ela executa direito e o cliente segue insatisfeito, porque o erro está no padrão, não na execução.",
+   "imagem": "/cartas/cliente-02.webp"
+  },
+  {
+   "id": "cliente-03",
+   "engrenagem": "cliente",
+   "n": 3,
+   "titulo": "Confiável vale mais que extraordinário",
+   "texto": "O cliente não espera que você seja extraordinário, e sim confiável: que entregue igual, toda vez, chova ou faça sol. Isso tem nome: promessa. “Abastecer em cinco minutos com o valor conferido em voz alta” é uma promessa. “Atender bem” não é.",
+   "pergunta": "Em quantos atendimentos de ontem a promessa ao cliente foi cumprida igual?",
+   "destaque": "foi cumprida igual",
+   "capitulo": 9,
+   "porque": "O cliente não volta pelo dia em que você brilhou, e sim porque sabe o que vai encontrar. A promessa escrita numa frase vira a régua que diz se ontem o sistema entregou.",
+   "comoAplicar": [
+    "Escreva sua promessa numa frase que alguém consiga cumprir",
+    "Escolha um jeito simples de conferir cada atendimento contra ela",
+    "Confira, nos atendimentos de hoje, quantos cumpriram a frase",
+    "Repita a contagem amanhã e compare"
+   ],
+   "erroComum": "Escrever uma promessa vaga como “atender bem”: ninguém sabe cumprir, ninguém sabe conferir, e a experiência volta a depender da sorte de pegar o atendente bom.",
+   "imagem": "/cartas/cliente-03.webp"
+  },
+  {
+   "id": "cliente-04",
+   "engrenagem": "cliente",
+   "n": 4,
+   "titulo": "A área ao lado também é cliente",
+   "texto": "O cliente de fora, quando se irrita, vai embora. O de dentro não tem para onde ir: Compras não pode trocar de TI. Então contorna: monta uma planilha paralela, pede favor ao colega. Nada disso chega como reclamação, mas é um cliente indo embora sem sair do lugar.",
+   "pergunta": "Qual área da empresa trabalha com uma planilha paralela para não depender de outra?",
+   "destaque": "uma planilha paralela",
+   "capitulo": 9,
+   "porque": "O cliente interno não pode trocar de área, então não reclama: contorna. A planilha paralela é o aviso que ele não dá e mostra onde o trabalho trava na passagem entre áreas.",
+   "comoAplicar": [
+    "Pergunte em cada área quais planilhas paralelas ela mantém",
+    "Descubra de qual área cada planilha foge",
+    "Colha, na hora, uma nota de satisfação com o atendimento interno",
+    "Conte satisfeitos e insatisfeitos por área a cada semana"
+   ],
+   "erroComum": "Perguntar ao cliente interno se recomendaria a área, ou somar a nota dele à do cliente de fora: essa média não diz nada sobre nenhum dos dois.",
+   "imagem": "/cartas/cliente-04.webp"
+  },
+  {
+   "id": "cliente-05",
+   "engrenagem": "cliente",
+   "n": 5,
+   "titulo": "Caso a caso é empurrar a mesma pedra",
+   "texto": "O cliente A reclama da demora. O B, da demora. O C, da demora. Três casos resolvidos separadamente, como eventos independentes. Mas são a mesma coisa dita três vezes: agrupadas sob um tema, “tempo de espera”, as reclamações aparecem quarenta vezes no mês. Aí se enxerga o incêndio estrutural.",
+   "pergunta": "Quantas vezes a reclamação mais repetida apareceu este mês?",
+   "destaque": "a reclamação mais repetida",
+   "capitulo": 9,
+   "porque": "Cada reclamação resolvida sozinha alivia um caso e deixa a causa intacta. Agrupar por tema e contar mostra que poucas causas geram a maioria das dores, e é nelas que se mexe.",
+   "comoAplicar": [
+    "Defina temas fixos: atendimento, tempo, qualidade, preço, ambiente, limpeza",
+    "Marque o tema de cada reclamação do mês numa coluna",
+    "Some quantas vezes cada tema apareceu",
+    "Dê dono e prazo ao tema campeão e conte de novo"
+   ],
+   "erroComum": "Resolver cada caso com urgência e achar que acabou: o episódio some, mas o tema volta, porque ninguém conta quantas vezes ele aparece.",
+   "imagem": "/cartas/cliente-05.webp"
+  },
+  {
+   "id": "cliente-06",
+   "engrenagem": "cliente",
+   "n": 6,
+   "titulo": "Escuta sem retorno ensina o cliente a calar",
+   "texto": "Coletar a nota, resolver o problema por dentro e não dizer nada a quem reclamou é como ler uma carta, resolver o assunto e nunca responder ao remetente. O cliente sente que falou com uma parede. Da próxima vez, nem reclama: vai direto para a porta.",
+   "pergunta": "Quem reclamou este mês e ficou sem saber o que foi feito?",
+   "destaque": "ficou sem saber",
+   "capitulo": 9,
+   "porque": "A escuta só está completa quando o cliente sabe que foi ouvido. Quem reclama e não recebe retorno aprende que falar com a empresa é falar com uma parede, e se cala.",
+   "comoAplicar": [
+    "Liste quem reclamou este mês e o que foi feito",
+    "Marque quem ainda não recebeu nenhum retorno",
+    "Mande a cada um: “ouvimos você, aqui está o que fizemos”",
+    "Registre a reação dele e confira se voltou a comprar"
+   ],
+   "erroComum": "Registrar só a ação da gestão e dar o caso por encerrado, sem guardar o retorno do cliente: no relatório o problema está resolvido, mas para ele ninguém respondeu.",
+   "imagem": "/cartas/cliente-06.webp"
+  },
+  {
+   "id": "cliente-07",
+   "engrenagem": "cliente",
+   "n": 7,
+   "titulo": "O cliente não avisa: ele só some",
+   "texto": "Fechada a venda, o cliente vira “ganho” no cadastro e é esquecido. Sem sistema, a empresa descobre a perda pela falta dele no faturamento, meses depois, quando não há mais volta. Entre “em risco” e “perdido”, muitas vezes há só uma ligação.",
+   "pergunta": "Qual bom cliente está há mais dias sem nenhum contato seu?",
+   "destaque": "sem nenhum contato seu",
+   "capitulo": 9,
+   "porque": "O cliente não avisa que vai embora: ele só some, e a falta dele aparece no faturamento meses depois. Quem tem que avisar é o sistema, enquanto uma ligação ainda resolve.",
+   "comoAplicar": [
+    "Liste seus melhores clientes e a data do último contato",
+    "Defina quantos dias sem contato acendem o alerta",
+    "Dê a cada alerta um dono que liga nesta semana",
+    "Registre o que ouviu e revise a lista toda semana"
+   ],
+   "erroComum": "Deixar o relacionamento na memória e no celular do vendedor: no dia em que ele sai, a carteira vai junto, e ninguém sabe quais clientes estavam esfriando.",
+   "imagem": "/cartas/cliente-07.webp"
+  },
+  {
+   "id": "cliente-08",
+   "engrenagem": "cliente",
+   "n": 8,
+   "titulo": "A média é uma mentira reconfortante",
+   "texto": "Notas de zero a dez, somadas e divididas, dão um 7,8 que parece ótimo e não diz nada. O certo é separar: nove ou dez é promotor, quase um vendedor gratuito; sete ou oito, passivo; zero a seis, detrator. Promotores menos detratores, sobre o total: esse saldo é o NPS.",
+   "pergunta": "Quantos detratores a sua operação produziu na semana passada?",
+   "destaque": "Quantos detratores",
+   "capitulo": 9,
+   "porque": "A média mistura o cliente apaixonado com o que está prestes a ir embora e te deixa dormir tranquilo. Contar detratores toda semana faz você parar de se parabenizar e começar a caçar problema.",
+   "comoAplicar": [
+    "Pergunte na hora, de zero a dez, quanto recomendaria",
+    "Separe as notas em promotores, passivos e detratores",
+    "Conte os detratores da semana em cada unidade",
+    "Compare o número com o da semana anterior, toda semana"
+   ],
+   "erroComum": "Comemorar um sete como vitória: quem dá sete ou oito não reclama, mas também não te defende, e troca você pela primeira opção um pouquinho melhor.",
+   "imagem": "/cartas/cliente-08.webp"
+  },
+  {
+   "id": "acoes-01",
+   "engrenagem": "acoes",
+   "n": 1,
+   "titulo": "Vontade vaga não sai do papel",
+   "texto": "“Precisamos melhorar o atendimento” não diz o quê, nem onde, nem quem, nem quando. Compare: “a Marina vai implantar o script de acolhimento na unidade Centro até sexta, treinando os três atendentes da manhã”. A primeira é uma vontade. A segunda dá para executar, cobrar e verificar.",
+   "pergunta": "Que linha do seu plano não diz quem faz nem até quando?",
+   "destaque": "quem faz nem até quando",
+   "capitulo": 10,
+   "porque": "Uma linha sem nome e sem data é um desejo, não uma ação. O 5W2H separa a intenção da execução, e o quem e o quando são as duas perguntas que mais faltam.",
+   "comoAplicar": [
+    "Releia o plano e sublinhe cada linha sem nome ou data",
+    "Reescreva o quê exato, sem palavra vaga como “melhorar”",
+    "Ponha em cada linha um único nome e uma data de entrega",
+    "Mostre ao responsável e peça que diga por onde começa"
+   ],
+   "erroComum": "Achar que escreveu uma ação quando só escreveu um desejo: “melhorar o atendimento” entra na ata e não sobrevive a nenhuma pergunta do 5W2H.",
+   "imagem": "/cartas/acoes-01.webp"
+  },
+  {
+   "id": "acoes-02",
+   "engrenagem": "acoes",
+   "n": 2,
+   "titulo": "Responsabilidade de todos é de ninguém",
+   "texto": "“A gente combinou” é a frase mais perigosa da gestão, porque “a gente” não é ninguém. Uma ação sem responsável é órfã, e ninguém cuida do que não é seu. Nenhuma decisão pode terminar sem um nome grudado nela: “a gente resolve” precisa virar “fulano resolve”.",
+   "pergunta": "Qual ação da sua lista tem “a gente” como dono?",
+   "destaque": "“a gente” como dono",
+   "capitulo": 10,
+   "porque": "Dono coletivo é convite para cada um esperar o outro. Um nome só cria alguém que vai ser perguntado na semana seguinte, e é essa pergunta que faz a ação andar.",
+   "comoAplicar": [
+    "Procure na lista “a gente”, “equipe” ou nome de área",
+    "Troque cada um por uma única pessoa, de nome e sobrenome",
+    "Confirme que essa pessoa tem poder e tempo para fazer",
+    "Avise o dono e pergunte pela ação na próxima cobrança"
+   ],
+   "erroComum": "Nomear a equipe inteira como dona para não constranger ninguém, e descobrir na semana seguinte que cada um achou que era com o outro.",
+   "imagem": "/cartas/acoes-02.webp"
+  },
+  {
+   "id": "acoes-03",
+   "engrenagem": "acoes",
+   "n": 3,
+   "titulo": "Nada pode evaporar",
+   "texto": "A ação nascida na auditoria, a da reunião, a do indicador ruim e a da reclamação do cliente precisam morar num lugar único, cada uma com a marca da origem. Quando cada área guarda a própria listinha, e o dono a dele na cabeça, os problemas se perdem nas frestas.",
+   "pergunta": "Hoje, em quantos cadernos, planilhas e grupos de WhatsApp as ações estão espalhadas?",
+   "destaque": "estão espalhadas",
+   "capitulo": 10,
+   "porque": "Quando cada área guarda a própria lista, o que a reunião decidiu não conversa com o que a auditoria apontou, e ambos somem. Um lugar único não deixa o problema fugir.",
+   "comoAplicar": [
+    "Conte os cadernos, planilhas e grupos onde há ações anotadas",
+    "Escolha um só lugar: quadro ou planilha, tanto faz",
+    "Copie cada ação para lá, marcando de onde ela nasceu",
+    "Conte quantas nasceram de cada origem e veja onde a empresa sangra"
+   ],
+   "erroComum": "Criar a lista única e continuar guardando as próprias pendências na cabeça: a equipe aprende que o lugar único vale para todos, menos para o dono.",
+   "imagem": "/cartas/acoes-03.webp"
+  },
+  {
+   "id": "acoes-04",
+   "engrenagem": "acoes",
+   "n": 4,
+   "titulo": "Estar ocupado não é estar resolvendo",
+   "texto": "Imagine quarenta ações em aberto, misturadas, iguais a olho nu. Três mudariam o rumo do mês; trinta e sete quase não importam. Quem executa na ordem do mais fácil fecha trinta e vê o resultado parado. E há as que custam muito e não movem nada: armadilhas.",
+   "pergunta": "Quais três ações da sua lista mudariam o mês e ficaram para depois?",
+   "destaque": "ficaram para depois",
+   "capitulo": 10,
+   "porque": "Quarenta ações tratadas com o mesmo peso afogam as três que mudariam o mês. Executar na ordem do mais fácil enche o dia e deixa o resultado exatamente onde estava.",
+   "comoAplicar": [
+    "Avalie impacto e esforço de cada ação aberta",
+    "Marque as três de maior impacto e coloque no topo",
+    "Cancele as de alto esforço e baixo impacto: são armadilhas",
+    "No fim do mês, confira se as três andaram"
+   ],
+   "erroComum": "Marcar a lista inteira como urgente para não ter de escolher: dez urgências viram zero, porque a palavra perde o sentido e a equipe não sabe o que atacar.",
+   "imagem": "/cartas/acoes-04.webp"
+  },
+  {
+   "id": "acoes-05",
+   "engrenagem": "acoes",
+   "n": 5,
+   "titulo": "O que não é cobrado não acontece",
+   "texto": "Você pode ter as ações mais bem escritas do mundo, todas num lugar só, e nada acontecer. Cobrança não é perseguição: é dizer à pessoa que aquilo que ela combinou importa, e que alguém vai lembrar. Sem ela, fazer ou não fazer dá no mesmo.",
+   "pergunta": "Em que dia e hora alguém confere, ação por ação, se foi feita?",
+   "destaque": "ação por ação",
+   "capitulo": 10,
+   "porque": "Sem um momento fixo de cobrança, a ação de melhoria perde sempre para o incêndio do dia. Perguntar uma a uma se foi feita mostra que o combinado importa.",
+   "comoAplicar": [
+    "Marque quinze a vinte minutos, toda semana, no mesmo horário",
+    "Ordene a lista com as atrasadas no topo",
+    "Agrupe por responsável e pergunte de cada uma: foi feita?",
+    "Feche só com evidência do feito, nunca com um “terminei”"
+   ],
+   "erroComum": "Fazer a reunião que gera ata e não gera cobrança, ou pulá-la na semana apertada: a equipe entende que fazer ou não fazer dá no mesmo.",
+   "imagem": "/cartas/acoes-05.webp"
+  },
+  {
+   "id": "acoes-06",
+   "engrenagem": "acoes",
+   "n": 6,
+   "titulo": "Adiar de novo quase nunca é acaso",
+   "texto": "Uma ação resolvida em cima do prazo é execução normal. Uma ação empurrada pela quarta ou quinta vez é um sintoma que grita. Ou o dono escolhido está errado, ou ela é grande demais, ou depende de uma decisão que ninguém quer tomar, ou é justamente a que mais dói.",
+   "pergunta": "De todas as ações abertas, qual já teve o prazo remarcado mais vezes?",
+   "destaque": "prazo remarcado mais vezes",
+   "capitulo": 10,
+   "porque": "A ação empurrada pela quinta vez não é um item atrasado, é um diagnóstico. Ela aponta exatamente o ponto onde a empresa vem fugindo de algo que dói.",
+   "comoAplicar": [
+    "Crie uma coluna que conte as remarcações de cada ação",
+    "Separe as que já foram remarcadas duas vezes ou mais",
+    "Pergunte: dono errado, ação grande demais ou decisão evitada?",
+    "Só dê um novo prazo depois de corrigir a causa"
+   ],
+   "erroComum": "Remarcar de novo, em silêncio, sem perguntar por que a ação não anda: o prazo muda, a ação continua parada e o problema real segue escondido.",
+   "imagem": "/cartas/acoes-06.webp"
+  },
+  {
+   "id": "acoes-07",
+   "engrenagem": "acoes",
+   "n": 7,
+   "titulo": "Conversa não se executa",
+   "texto": "Alguém levanta um problema que todo mundo conhece. A mesa concorda, debate com paixão, alguém diz uma frase que parece solução, e todos saem com a sensação de que a reunião rendeu. Três meses depois, a mesma reunião acontece, com o mesmo problema. É o ciclo da redescoberta.",
+   "pergunta": "Em quantas reuniões o problema principal de hoje já foi “resolvido”?",
+   "destaque": "já foi “resolvido”",
+   "capitulo": 10,
+   "porque": "Quando o problema vive só na conversa, todos saem achando que resolveram quando apenas falaram sobre resolver. Essa sensação alivia a pressão que faria a ação acontecer de verdade.",
+   "comoAplicar": [
+    "Liste os temas que voltaram à pauta mais de uma vez",
+    "Pare a reunião quando alguém disser “precisamos resolver isso”",
+    "Transforme a frase em ação escrita antes de mudar de assunto",
+    "Abra a reunião seguinte conferindo essas ações, antes da pauta"
+   ],
+   "erroComum": "Culpar a equipe por não executar, quando ela nunca recebeu uma ação de verdade: recebeu uma conversa, e conversa não se executa.",
+   "imagem": "/cartas/acoes-07.webp"
+  },
+  {
+   "id": "acoes-08",
+   "engrenagem": "acoes",
+   "n": 8,
+   "titulo": "Resolver duas vezes é desperdício",
+   "texto": "Uma ação bem executada resolve o problema uma vez. Mas a operação esquece: quem aprendeu o jeito certo sai, muda de turno ou é substituído, e o conserto de hoje quebra de novo amanhã. Toda ação que deu certo precisa deixar de ser um feito isolado e virar padrão.",
+   "pergunta": "Qual problema resolvido este ano voltou porque a solução não virou padrão?",
+   "destaque": "não virou padrão",
+   "capitulo": 10,
+   "porque": "A operação tem memória curta: quem aprendeu o jeito certo sai ou muda de turno, e o conserto se perde. Resolver o mesmo problema duas vezes é o desperdício mais silencioso.",
+   "comoAplicar": [
+    "Liste os problemas resolvidos este ano que voltaram",
+    "Para cada um, descubra o que mudou quando deu certo",
+    "Escreva esse jeito como a nova forma de fazer",
+    "Ensine a quem não estava lá e confira no mês seguinte"
+   ],
+   "erroComum": "Fechar a ação e comemorar o conserto sem registrar o jeito certo: o conhecimento fica com quem resolveu, e o problema volta quando essa pessoa sai.",
+   "imagem": "/cartas/acoes-08.webp"
+  },
+  {
+   "id": "padrao-01",
+   "engrenagem": "padrao",
+   "n": 1,
+   "titulo": "Você não escala uma pessoa; escala um processo",
+   "texto": "Na expansão de uma transportadora de gás, a unidade nova cometeu erros de principiante que a matriz não cometia. A matriz não tinha sistema perfeito: tinha veteranos que compensavam as lacunas no improviso. Na unidade nova, com gente nova, só as lacunas vieram junto.",
+   "pergunta": "Que lacuna do seu sistema alguém cobre no improviso todo dia?",
+   "destaque": "no improviso todo dia",
+   "capitulo": 11,
+   "porque": "Onde alguém cobre uma lacuna no improviso, o sistema parece bom, mas não está. Na segunda unidade, sem os veteranos, só a lacuna viaja junto.",
+   "comoAplicar": [
+    "Liste os problemas que alguém resolve de memória toda semana",
+    "Pergunte a cada um: o que você faz que não está escrito?",
+    "Transforme cada improviso recorrente em passo escrito e verificável",
+    "Teste numa equipe que nunca conviveu com esses veteranos"
+   ],
+   "erroComum": "Achar que, porque a operação atual funciona, o jeito de fazer já está garantido, quando boa parte dele ainda mora na cabeça dos veteranos.",
+   "imagem": "/cartas/padrao-01.webp"
+  },
+  {
+   "id": "padrao-02",
+   "engrenagem": "padrao",
+   "n": 2,
+   "titulo": "Copie o melhor, não o mais antigo",
+   "texto": "Para escrever o padrão, não pergunte: observe quem faz melhor. A extração quebra de jeitos previsíveis: o veterano, observado, atua para a câmera; você senta com o mais antigo, e não com quem entrega mais; ou tenta capturar tudo e produz quarenta passos que ninguém lê.",
+   "pergunta": "Quem do time entrega mais e nunca foi observado para escrever o padrão?",
+   "destaque": "nunca foi observado",
+   "capitulo": 11,
+   "porque": "Quem entrega mais costuma não saber explicar o que faz: o conhecimento está nas mãos, não na fala. Por isso o padrão nasce de observar o melhor, não de perguntar ao mais antigo.",
+   "comoAplicar": [
+    "Escolha quem tem o melhor resultado, pela evidência, não pela antiguidade",
+    "Acompanhe por alguns dias e peça que narre enquanto executa",
+    "Grave, anote e devolva o rascunho para ele corrigir",
+    "Repita as rodadas até o texto espelhar o que ele faz"
+   ],
+   "erroComum": "Perguntar em vez de observar. A resposta volta como “é experiência”, e o passo mais valioso, aquele que a pessoa nem sabe que dá, fica de fora do padrão.",
+   "imagem": "/cartas/padrao-02.webp"
+  },
+  {
+   "id": "padrao-03",
+   "engrenagem": "padrao",
+   "n": 3,
+   "titulo": "Poesia corporativa não muda nada",
+   "texto": "Muito padrão é escrito assim: “prezar pela excelência no atendimento”, “manter o ambiente sempre limpo”. Ninguém consegue seguir nem verificar isso: cada um entende de um jeito. Padrão de verdade diz “o banheiro é higienizado a cada duas horas” e vira pergunta de sim ou não, respondida olhando a realidade.",
+   "pergunta": "No seu padrão, que adjetivo ninguém consegue verificar?",
+   "destaque": "ninguém consegue verificar",
+   "capitulo": 11,
+   "porque": "Adjetivo é poesia: cada um entende “limpo” de um jeito, e ninguém consegue conferir. Item verificável vira pergunta de sim ou não, com a mesma régua para todos.",
+   "comoAplicar": [
+    "Sublinhe cada adjetivo do padrão que sua equipe mais usa",
+    "Troque cada um por algo observável: o quê, quando, quanto",
+    "Escreva a pergunta de conferência que se responde com sim ou não",
+    "Peça a duas pessoas que verifiquem e compare as respostas"
+   ],
+   "erroComum": "Trocar o adjetivo pela frequência e esquecer o critério: “higienizar a cada duas horas” sem dizer o que é ficar bom deixa a qualidade no gosto de quem olha.",
+   "imagem": "/cartas/padrao-03.webp"
+  },
+  {
+   "id": "padrao-04",
+   "engrenagem": "padrao",
+   "n": 4,
+   "titulo": "Transferido é o que um estranho reproduz",
+   "texto": "Um borracheiro com mais de vinte anos de estrada passava a mão pelo pneu antes de olhar, sem mencionar o gesto. O procedimento dizia “verificar o desgaste”. Sozinho, com o texto na mão, um novato pulou esse gesto: verificar, para quem não tem vinte anos de mão, é só olhar.",
+   "pergunta": "Quem você deu por treinado sem nunca vê-lo executar sozinho?",
+   "destaque": "sem nunca vê-lo executar sozinho",
+   "capitulo": 11,
+   "porque": "Escrever o padrão não garante que ele funcione, só que existe. O conhecimento só é transferido quando um estranho o reproduz sozinho, e onde o novato tropeça é onde o texto ainda está implícito.",
+   "comoAplicar": [
+    "Entregue o procedimento a um recém-contratado de verdade",
+    "Observe a execução inteira em silêncio, sem ajudar",
+    "Anote o ponto exato onde ele hesita ou pula um passo",
+    "Reescreva esse item e repita até ele executar como o veterano"
+   ],
+   "erroComum": "Testar com quem já sabe um pouco: ele preenche os buracos sozinho e o padrão parece pronto. Só um iniciante de verdade revela onde o texto ainda está implícito.",
+   "imagem": "/cartas/padrao-04.webp"
+  },
+  {
+   "id": "padrao-05",
+   "engrenagem": "padrao",
+   "n": 5,
+   "titulo": "A empresa precisa das duas metades",
+   "texto": "Escrever o padrão pede dois manuais. O Book da Operação diz como se faz: conferir o caixa, receber a mercadoria. O Book Corporativo diz o que vale aqui, em qualquer área: até quanto se dá de desconto, quem autoriza, o que faz alguém ser promovido.",
+   "pergunta": "Que decisão você repetiu este mês para pessoas diferentes e não escreveu?",
+   "destaque": "e não escreveu",
+   "capitulo": 11,
+   "porque": "Toda decisão que você repete para pessoas diferentes é uma diretriz que devia estar escrita. Ela não pertence a processo nenhum: diz o que a empresa é e vale em qualquer área.",
+   "comoAplicar": [
+    "Liste o que você respondeu mais de uma vez este mês",
+    "Pergunte: em outra unidade, isto continuaria valendo?",
+    "Escreva as que continuam no Book Corporativo, na hora",
+    "Mostre a regra a quem perguntou e veja se a dúvida volta"
+   ],
+   "erroComum": "Jogar tudo num Book só. Vira manual de processos sem uma linha sobre o que a empresa não aceita, ou carta de valores bonita sem instrução de como se faz.",
+   "imagem": "/cartas/padrao-05.webp"
+  },
+  {
+   "id": "padrao-06",
+   "engrenagem": "padrao",
+   "n": 6,
+   "titulo": "Documentar sem executar é teoria",
+   "texto": "A empresa contrata uma consultoria e ganha um belo manual de procedimentos, encadernado e completo. Ele vai para uma gaveta ou para uma pasta digital que ninguém abre. O padrão existe no papel e não muda nada na operação, que segue fazendo do jeito de sempre.",
+   "pergunta": "Qual padrão escrito não aparece hoje como tarefa na rotina de ninguém?",
+   "destaque": "na rotina de ninguém",
+   "capitulo": 11,
+   "porque": "Um padrão que ninguém executa é só um documento. Ele ganha vida quando aparece como tarefa na rotina de quem faz, todo dia, com o passo a passo junto e prova de cumprimento.",
+   "comoAplicar": [
+    "Liste os padrões escritos e quem deveria executar cada um",
+    "Escolha um que não está na rotina de ninguém",
+    "Crie a tarefa recorrente para essa pessoa, com o padrão anexado",
+    "Exija evidência e confira na semana seguinte se aconteceu"
+   ],
+   "erroComum": "Contratar ou produzir um manual completo e achar que o trabalho acabou. Documentar é menos da metade: sem a ponte para a rotina, a operação segue do jeito de sempre.",
+   "imagem": "/cartas/padrao-06.webp"
+  },
+  {
+   "id": "padrao-07",
+   "engrenagem": "padrao",
+   "n": 7,
+   "titulo": "Toda melhoria vira o novo padrão",
+   "texto": "O que era o melhor jeito há dois anos pode estar vencido hoje. Melhorar o padrão cria uma nova versão, e quem leu a antiga precisa reaprender. E padrão vivo tem data: a da última revisão. Sem ela, ninguém sabe se ainda vale.",
+   "pergunta": "Há quanto tempo não se revisa o padrão que sua equipe mais usa?",
+   "destaque": "não se revisa o padrão",
+   "capitulo": 11,
+   "porque": "O melhor jeito de dois anos atrás pode estar vencido hoje, e padrão sem data de revisão é padrão que ninguém sabe se ainda vale. Aí, cada um segue do seu jeito.",
+   "comoAplicar": [
+    "Escreva em cada padrão a data da última revisão",
+    "Marque cada um como atualizado, em revisão ou vencido",
+    "Revise o mais usado com quem executa e valide a nova versão",
+    "Peça que todos leiam e confirmem a versão nova"
+   ],
+   "erroComum": "Publicar a versão melhorada e não obrigar quem leu a antiga a reler: a equipe continua executando a versão velha que está na cabeça dela.",
+   "imagem": "/cartas/padrao-07.webp"
+  },
+  {
+   "id": "padrao-08",
+   "engrenagem": "padrao",
+   "n": 8,
+   "titulo": "Padrão bem-feito potencializa o talento",
+   "texto": "Um bom sistema separa o que nunca muda, os princípios, do que deve melhorar sempre, a forma de executar. O erro oposto ao manual vago é roteirizar cada gesto até sufocar as pessoas. Padronizam-se o resultado e a verificação, não cada respiração. Assim, sobra espaço para o talento.",
+   "pergunta": "Quantos passos do seu padrão principal não mudam o resultado?",
+   "destaque": "não mudam o resultado",
+   "capitulo": 11,
+   "porque": "Padrão bom fixa o resultado e a forma de verificar, não cada gesto. Cada passo que não muda o resultado só sufoca quem executa e tira o espaço onde o talento faz diferença.",
+   "comoAplicar": [
+    "Escreva no topo o resultado que o padrão precisa garantir",
+    "Para cada passo, pergunte: tirando este, o resultado muda?",
+    "Corte os que não mudam e mantenha a pergunta de verificação",
+    "Teste a versão enxuta com um novato e confira o resultado"
+   ],
+   "erroComum": "Ao enxugar, cortar também a verificação. Sem saber como conferir que ficou bom, o padrão volta a ser prosa vaga.",
+   "imagem": "/cartas/padrao-08.webp"
+  },
+  {
+   "id": "auditoria-01",
+   "engrenagem": "auditoria",
+   "n": 1,
+   "titulo": "Não se corrige o que não se vê",
+   "texto": "Nenhum alarme toca quando o banheiro vai ficando sujo aos poucos, quando a conferência passa a ser feita por cima, quando o equipamento ganha uma pequena folga. Esses desvios crescem em silêncio, como doença que não dói no começo. Um dia, viram o cliente que foi embora.",
+   "pergunta": "Qual pequeno desvio da operação todo mundo conhece e ninguém conferiu?",
+   "destaque": "e ninguém conferiu",
+   "capitulo": 12,
+   "porque": "Os problemas que derrubam uma empresa quase nunca são surpresas: são pequenos desvios conhecidos que ninguém verificou a tempo. O incêndio de amanhã é o desvio de hoje que ninguém auditou ontem.",
+   "comoAplicar": [
+    "Liste os combinados da operação que ninguém confere hoje",
+    "Pergunte à equipe qual deles já afrouxou “por cima”",
+    "Vá ver na operação, com os próprios olhos, o mais crítico",
+    "Vire esse ponto em item de verificação e confira de novo"
+   ],
+   "erroComum": "Olhar só para o que grita, como a reclamação e o número que despencou, e deixar o desvio silencioso crescer até ser descoberto pelo estrago.",
+   "imagem": "/cartas/auditoria-01.webp"
+  },
+  {
+   "id": "auditoria-02",
+   "engrenagem": "auditoria",
+   "n": 2,
+   "titulo": "Detecção não pode depender de sorte",
+   "texto": "Na empresa sem sistema, a detecção depende de o dono acordar de bom humor e dar uma passada na unidade, de o cliente reclamar em vez de sumir, de um funcionário corajoso apontar o erro. Melhor auditar um pouco toda semana do que tudo uma vez por ano.",
+   "pergunta": "Quantas rondas de auditoria aconteceram nas últimas quatro semanas?",
+   "destaque": "nas últimas quatro semanas",
+   "capitulo": 12,
+   "porque": "O que depende de sorte falha. Se nenhuma ronda aconteceu no último mês, a detecção ficou no acaso: no humor do dono, na reclamação do cliente ou na coragem de alguém.",
+   "comoAplicar": [
+    "Conte as rondas feitas nas últimas quatro semanas",
+    "Marque no calendário uma ronda curta, com dia e hora fixos",
+    "Dê dono à ronda, de preferência quem não executa o processo",
+    "Registre a data da última ronda e da próxima, e cumpra"
+   ],
+   "erroComum": "Combinar “toda semana” sem marcar a data no calendário: sem a última e a próxima ronda anotadas, a auditoria vira “quando sobrar tempo”, e não sobra.",
+   "imagem": "/cartas/auditoria-02.webp"
+  },
+  {
+   "id": "auditoria-03",
+   "engrenagem": "auditoria",
+   "n": 3,
+   "titulo": "A nota não é gosto, é régua",
+   "texto": "Na escala de zero a dez, quase tudo vira sete: parece aprovação e esconde a mediocridade. A régua 0-1-3 só admite três notas: zero, quebrou; um, fez pela metade; três, fez direito. Como o um vale só um terço, o mais ou menos pontua quase como falha.",
+   "pergunta": "Que item da sua auditoria é pontuado sem critério escrito antes?",
+   "destaque": "sem critério escrito antes",
+   "capitulo": 12,
+   "porque": "Sem critério escrito antes, a nota é a opinião de quem olha, e quase tudo vira “sete”. Com zero, um e três definidos junto com o padrão, todos enxergam a mesma coisa.",
+   "comoAplicar": [
+    "Escolha o padrão do processo mais crítico",
+    "Transforme cada item numa pergunta de verificação clara",
+    "Escreva antes o que vale zero, um e três",
+    "Pontue a próxima ronda só pela régua escrita e compare"
+   ],
+   "erroComum": "Deixar o auditor decidir na hora o que é um e o que é três: a nota volta a ser gosto e o “mais ou menos” passa como aprovação.",
+   "imagem": "/cartas/auditoria-03.webp"
+  },
+  {
+   "id": "auditoria-04",
+   "engrenagem": "auditoria",
+   "n": 4,
+   "titulo": "Nota baixa vira ação na hora",
+   "texto": "Detectar sem responder é sentir o vírus e cruzar os braços. Na auditoria que funciona, cada nota baixa dispara uma resposta na mesma hora: o zero vira ação urgente; o um, ação de prioridade média. E a correção só vale depois de reverificada na ronda seguinte.",
+   "pergunta": "Quantas notas zero da última auditoria viraram ação com dono no mesmo dia?",
+   "destaque": "no mesmo dia",
+   "capitulo": 12,
+   "porque": "Achar o desvio é metade do trabalho. A nota baixa só protege a operação quando vira, no mesmo dia, uma ação com dono, prazo e prioridade, e a correção é conferida na ronda seguinte.",
+   "comoAplicar": [
+    "Pegue as notas zero e um da última auditoria",
+    "Transforme cada uma em ação com dono e prazo no mesmo dia",
+    "Trate o zero como urgente e o um como prioridade média",
+    "Reverifique cada correção na ronda seguinte antes de fechar"
+   ],
+   "erroComum": "Fazer o relatório lindo de não-conformidades e deixá-lo na gaveta: todos sabem do problema, ninguém conserta, e a auditoria vira papel que ninguém lê.",
+   "imagem": "/cartas/auditoria-04.webp"
+  },
+  {
+   "id": "auditoria-05",
+   "engrenagem": "auditoria",
+   "n": 5,
+   "titulo": "Segurança é resultado de um sistema",
+   "texto": "Depois de um acidente fatal, uma transportadora não caçou culpados: reconstruiu o sistema em torno da segurança. Em dois anos, os acidentes com afastamento caíram de dez para um, e a equipe passou a fazer 4.712 relatos num ano, apontando risco e quase-acidente.",
+   "pergunta": "Quantos problemas deste mês você conheceu pelo estrago, não pelo relato?",
+   "destaque": "conheceu pelo estrago",
+   "capitulo": 12,
+   "porque": "Quem descobre o problema pelo estrago já pagou caro por ele. A segurança daquela transportadora não veio de sorte nem de gente especial: veio de um sistema que fazia o risco ser relatado antes.",
+   "comoAplicar": [
+    "Liste os problemas do mês e como você soube de cada um",
+    "Separe os que chegaram por relato dos que chegaram pelo estrago",
+    "Crie um canal simples para relatar risco e quase-acidente",
+    "Conte os relatos todo mês e acompanhe se sobem"
+   ],
+   "erroComum": "Reagir ao estrago caçando o culpado, punindo e torcendo para não repetir, em vez de tratar o problema como sinal de que o sistema falhou.",
+   "imagem": "/cartas/auditoria-05.webp"
+  },
+  {
+   "id": "auditoria-06",
+   "engrenagem": "auditoria",
+   "n": 6,
+   "titulo": "Auditoria que caça culpado fica cega",
+   "texto": "Quando a pergunta vira “quem falhou?”, e não “o que falhou?”, o auditado esconde o desvio. Se o zero leva à bronca, ele maquia e o três vira teatro. E o auditor que surge para pegar alguém só vê a operação arrumada. A régua mede para corrigir.",
+   "pergunta": "Qual foi a última nota zero que virou bronca em vez de ação?",
+   "destaque": "bronca em vez de ação",
+   "capitulo": 12,
+   "porque": "Quando o zero vira bronca, o auditado aprende a esconder e a operação só se arruma quando o auditor aparece. A pergunta que protege o sistema é “o que falhou?”, não “quem falhou?”.",
+   "comoAplicar": [
+    "Relembre como você reagiu ao último zero da auditoria",
+    "Troque a pergunta da ronda por “o que o sistema permitiu?”",
+    "Anuncie a cadência das rondas em vez de aparecer de surpresa",
+    "Feche cada zero com uma ação, nunca com uma bronca"
+   ],
+   "erroComum": "Fazer da ronda uma emboscada para “pegar” alguém: a equipe arruma tudo só quando o auditor chega, e a nota três vira teatro.",
+   "imagem": "/cartas/auditoria-06.webp"
+  },
+  {
+   "id": "auditoria-07",
+   "engrenagem": "auditoria",
+   "n": 7,
+   "titulo": "A verdade aparece na comparação",
+   "texto": "Uma unidade que se dá noventa e recebe sessenta na auditoria não tem só um problema de operação: tem um problema de percepção. Não enxerga o próprio padrão, ou não aprendeu a medi-lo. A distância entre a autoavaliação e a auditoria independente mostra onde ela menos se enxerga.",
+   "pergunta": "Quem confere, de fora, a nota que cada área dá a si mesma?",
+   "destaque": "dá a si mesma",
+   "capitulo": 12,
+   "porque": "Toda área tende a se dar nota alta. Só a comparação com uma auditoria independente, na mesma régua, mostra a distância entre o que ela diz de si e o que realmente é.",
+   "comoAplicar": [
+    "Peça a cada área que se avalie na régua 0-1-3",
+    "Mande alguém de fora auditar os mesmos itens",
+    "Ponha as duas notas lado a lado, item a item",
+    "Guarde o histórico e veja se a distância diminui"
+   ],
+   "erroComum": "Tolerar a autoavaliação inflada, em que todo mundo se dá dez e ninguém é confrontado com a nota encontrada por quem veio de fora.",
+   "imagem": "/cartas/auditoria-07.webp"
+  },
+  {
+   "id": "auditoria-08",
+   "engrenagem": "auditoria",
+   "n": 8,
+   "titulo": "Problema achado é presente, não culpa",
+   "texto": "Um desvio encontrado não é culpa a punir: é a coisa mais barata que aquele problema jamais vai ser. Achado hoje, pequeno, custa uma fração do desastre de daqui a três meses. Quem trata o problema como presente para de esconder e começa a apontar.",
+   "pergunta": "Quando foi a última vez que alguém apontou um desvio antes do auditor?",
+   "destaque": "antes do auditor",
+   "capitulo": 12,
+   "porque": "O desvio achado hoje é o mais barato que ele vai ser. Se ninguém aponta antes do auditor, a equipe ainda acha que apontar é confessar culpa, e não ajudar o time.",
+   "comoAplicar": [
+    "Pergunte na reunião qual desvio alguém viu esta semana",
+    "Agradeça em público quem apontou antes da ronda",
+    "Converta cada desvio apontado em ação com dono",
+    "Conte, mês a mês, quantos desvios a equipe apontou primeiro"
+   ],
+   "erroComum": "Dizer que o problema é um presente e, na primeira notícia ruim, fechar a cara: a equipe volta a varrer o desvio para debaixo do tapete.",
+   "imagem": "/cartas/auditoria-08.webp"
+  },
+  {
+   "id": "meta-01",
+   "engrenagem": "meta",
+   "n": 1,
+   "titulo": "Uma prioridade acima de todas",
+   "texto": "O planejamento costuma errar por excesso: metas, indicadores e prioridades demais. A empresa que define quarenta metas numa reunião de janeiro não atinge nenhuma. A gestão madura elege um único número, o que muda o jogo agora.",
+   "pergunta": "Perguntadas hoje, quantas pessoas do time diriam a mesma meta número um?",
+   "destaque": "a mesma meta número um",
+   "capitulo": 13,
+   "porque": "Metas demais diluem a energia em tantas frentes que nenhuma se move. A prioridade número um só vira foco quando desce até a ponta e cada pessoa sabe qual é a sua hoje.",
+   "comoAplicar": [
+    "Pergunte a cinco pessoas, separadas, qual é a meta número um",
+    "Escolha um único número que, se movido, muda o jogo agora",
+    "Adie as outras metas até essa estar girando de verdade",
+    "Repita a pergunta daqui a um mês e compare as respostas"
+   ],
+   "erroComum": "Sair do planejamento com uma lista de metas “todas prioritárias”: a energia se espalha em vinte frentes e, meses depois, ninguém sabe dizer qual delas andou.",
+   "imagem": "/cartas/meta-01.webp"
+  },
+  {
+   "id": "meta-02",
+   "engrenagem": "meta",
+   "n": 2,
+   "titulo": "A meta errada, perseguida com perfeição",
+   "texto": "Uma grande empresa de alimentos adotou um método de metas famoso por cortar custos. Cortou mesmo, mas sem criar nada de valor para o cliente: perseguiu a meta errada com perfeição. Anos depois, reconheceu no balanço uma perda de cerca de quinze bilhões de dólares.",
+   "pergunta": "Quantas das suas metas medem algo que o cliente nem percebe?",
+   "destaque": "o cliente nem percebe",
+   "capitulo": 13,
+   "porque": "Uma máquina boa de execução persegue a meta errada com a mesma eficiência que a certa. Se o número mede a conveniência da empresa, quanto melhor a execução, mais rápido chega ao lugar errado.",
+   "comoAplicar": [
+    "Liste as metas que a sua empresa cobra hoje",
+    "Ao lado de cada uma, escreva o que o cliente ganha com ela",
+    "Pergunte: dá para bater este número traindo o cliente?",
+    "Reescreva essas metas medindo o que o cliente ganha"
+   ],
+   "erroComum": "Escolher a métrica que mede a atividade da empresa, o que ela quer vender, e não o valor entregue: o indicador sobe lindamente enquanto destrói a confiança do cliente.",
+   "imagem": "/cartas/meta-02.webp"
+  },
+  {
+   "id": "meta-03",
+   "engrenagem": "meta",
+   "n": 3,
+   "titulo": "Ninguém consegue agir sobre dez milhões",
+   "texto": "A meta anual, como “faturar dez milhões”, é bonita e inútil: grande e distante demais, sem alça por onde pegar. O trabalho é quebrar a meta por mês, semana e dia, com a parte de cada unidade proporcional ao que produz, até caber na palma da mão de quem atende.",
+   "pergunta": "Quem na ponta sabe quanto precisa fazer hoje, neste turno?",
+   "destaque": "quanto precisa fazer hoje",
+   "capitulo": 13,
+   "porque": "Ninguém consegue agir sobre um número anual. A meta só vira trabalho quando é fatiada até o dia e o turno, e cada unidade recebe a parte proporcional ao que de fato produz.",
+   "comoAplicar": [
+    "Divida a meta do ano por mês, semana e dia",
+    "Distribua cada parte pelo peso real de cada unidade",
+    "Entregue a quem atende o número de hoje, neste turno",
+    "Pergunte na ponta, amanhã cedo, quanto precisa fazer hoje"
+   ],
+   "erroComum": "Dividir a meta em partes iguais, como se todo dia e toda unidade fossem iguais: distribuir o sonho assim entre realidades desiguais é a receita para frustrar todo mundo.",
+   "imagem": "/cartas/meta-03.webp"
+  },
+  {
+   "id": "meta-04",
+   "engrenagem": "meta",
+   "n": 4,
+   "titulo": "É preciso ganhar o direito de sonhar grande",
+   "texto": "Antes de cobrar uma meta, três perguntas, nesta ordem: a rotina que produz o número existe, com dono e horário? É cumprida, com evidência, acima de oitenta por cento? A auditoria confirma o padrão na ponta? Um “não”, e o problema está embaixo da meta.",
+   "pergunta": "Qual meta você cobra hoje sobre uma rotina cumprida abaixo de oitenta por cento?",
+   "destaque": "abaixo de oitenta por cento",
+   "capitulo": 13,
+   "porque": "Cobrar meta de quem não tem a rotina rodando é cobrar o placar de um time que ainda não sabe jogar. Antes do número, a operação que o produz precisa estar de pé.",
+   "comoAplicar": [
+    "Escolha a meta que você mais cobra hoje",
+    "Nomeie a rotina que produz esse número, com dono e horário",
+    "Meça o cumprimento dela, com evidência, no último mês",
+    "Abaixo de oitenta por cento, conserte a rotina antes da meta"
+   ],
+   "erroComum": "Aumentar a meta ou a cobrança quando a empresa não chega lá, achando que falta disciplina ou comprometimento, quando o problema está no sistema que deveria produzir o número.",
+   "imagem": "/cartas/meta-04.webp"
+  },
+  {
+   "id": "meta-05",
+   "engrenagem": "meta",
+   "n": 5,
+   "titulo": "Resultado no dia trinta é autópsia",
+   "texto": "Quarenta por cento da meta no dia dez é ótimo; no dia vinte e cinco, é desastre. O número é o mesmo; muda o ritmo. Quem só soma no dia trinta escreve o relatório do fracasso. Quem mede todo dia ouve o alarme com vinte dias para reagir.",
+   "pergunta": "No ritmo de hoje, em quanto o seu mês vai fechar?",
+   "destaque": "No ritmo de hoje",
+   "capitulo": 13,
+   "porque": "O resultado do dia trinta é autópsia: chega quando nada mais pode ser feito. A projeção diária transforma o mesmo número num alarme, tocando enquanto ainda há dias para reagir.",
+   "comoAplicar": [
+    "Divida o que falta da meta pelos dias que restam",
+    "Projete em quanto o mês fecha no ritmo de hoje",
+    "Se a projeção ficar abaixo, combine uma ação no mesmo dia",
+    "Refaça a conta amanhã e veja se o ritmo mudou"
+   ],
+   "erroComum": "Medir o ritmo contra uma linha reta num mês com relevo: com sazonalidade ou unidade em rampa, a comparação certa é com a curva esperada para esta altura.",
+   "imagem": "/cartas/meta-05.webp"
+  },
+  {
+   "id": "meta-06",
+   "engrenagem": "meta",
+   "n": 6,
+   "titulo": "Uma meta séria se alimenta sozinha da operação",
+   "texto": "Alguém abre a planilha quando lembra e digita quanto acha que a área entregou, com uma dose de esperança. O número vem da percepção, e a percepção mente. O realizado confiável é a soma do que aconteceu, lançado dia a dia pela operação.",
+   "pergunta": "Neste mês, que número do painel alguém digitou de cabeça, arredondando para cima?",
+   "destaque": "digitou de cabeça",
+   "capitulo": 13,
+   "porque": "Número digitado de cabeça vem da percepção de quem preenche, e a percepção mente, quase sempre para cima. Só o realizado somado da operação impede a empresa de mentir para si mesma.",
+   "comoAplicar": [
+    "Marque no painel cada número que alguém digita à mão",
+    "Descubra de qual lançamento diário da operação ele deveria vir",
+    "Passe a somar o realizado direto desses lançamentos",
+    "Confira na semana seguinte se algum número ainda é digitado"
+   ],
+   "erroComum": "Confiar na planilha que alguém atualiza quando lembra, com uma dose de esperança: todo mundo acha que está indo bem até o tombo.",
+   "imagem": "/cartas/meta-06.webp"
+  },
+  {
+   "id": "meta-07",
+   "engrenagem": "meta",
+   "n": 7,
+   "titulo": "Torcer não move ponteiro nenhum",
+   "texto": "Meta sem alavanca é o gestor encarando o painel como se torcer movesse o ponteiro. Toda meta precisa de algo que a operação faça hoje e que mova o número: uma rotina, um padrão, uma ação. Essa alavanca tem de estar escrita ao lado da meta. Sem ela, é desejo.",
+   "pergunta": "Qual meta do seu painel não tem a alavanca escrita ao lado?",
+   "destaque": "a alavanca escrita ao lado",
+   "capitulo": 13,
+   "porque": "Meta sem alavanca é pura ansiedade: o número fica ali, sem nenhuma ação clara que o faça subir. Escrever ao lado dela o que a operação faz hoje transforma um número num plano.",
+   "comoAplicar": [
+    "Abra o painel e percorra as metas, uma por uma",
+    "Escreva ao lado a rotina, padrão ou ação que a move",
+    "Ponha a alavanca na rotina desta semana, com dono e horário",
+    "No fechamento, veja se a alavanca aconteceu e o número andou"
+   ],
+   "erroComum": "Responder “o que move esse número?” com outro indicador: indicador é termômetro, e ninguém esquenta o quarto apertando o termômetro.",
+   "imagem": "/cartas/meta-07.webp"
+  },
+  {
+   "id": "meta-08",
+   "engrenagem": "meta",
+   "n": 8,
+   "titulo": "Quem leva ao topo são os passos",
+   "texto": "Em 2012, o autor escreveu uma meta: cem milhões de reais por ano em dez anos. Deixou o número de lado e cuidou da rotina, da equipe, do padrão. Nove anos depois, um ano antes do prazo, a empresa passou dos cem milhões. A meta só tinha mostrado a direção.",
+   "pergunta": "Qual meta deste ano não tem nenhum trabalho diário por trás?",
+   "destaque": "nenhum trabalho diário",
+   "capitulo": 13,
+   "porque": "Direção se escreve no primeiro dia; meta cobrável só se sustenta com trabalho diário embaixo. A meta aponta o topo da montanha, mas quem leva até lá são os passos, não o cume.",
+   "comoAplicar": [
+    "Liste as metas que você anunciou para este ano",
+    "Marque as que ninguém trabalha em nenhum dia comum",
+    "Mantenha essas como direção, sem desdobrar nem cobrar por enquanto",
+    "Reveja no trimestre e cobre só a que ganhou operação embaixo"
+   ],
+   "erroComum": "Acordar todo dia calculando quanto falta para o número gigante do horizonte: quem encara o placar o dia inteiro, cobrando, pressionando e sofrendo, quase nunca chega.",
+   "imagem": "/cartas/meta-08.webp"
+  }
+ ]
+}
