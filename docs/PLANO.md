@@ -5,7 +5,7 @@ a Sequência do livro: primeiro a rotina, a meta por último.
 
 1. ✅ **Conta e time.** Cadastro, login do gestor, criação do time e link pessoal de cada pessoa. Isolamento por `conta_id` testado.
 2. ✅ **Diagnóstico.** Gravar as respostas do gestor e do time; resultado, faixas, foco e distância (as regras já existem em `shared/motor.ts`).
-3. **Rotina.** Combinados com dia, dono e prova; tela do celular do time para marcar; aderência.
+3. ✅ **Rotina.** Combinados com dia, dono e prova; tela do celular do time para marcar; aderência.
 4. **Ações.** A fazer, Fazendo e Feito com prova; ações nascendo da rotina, da reunião e das cartas.
 5. **Reunião e cartas.** Pauta montada sozinha, sorteio da carta e de quem lê, missões de duas semanas.
 6. **Primeiro acesso e assinatura.** O passo a passo de 6 telas e o pagamento.

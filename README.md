@@ -32,6 +32,7 @@ npx vite               # app na porta 5173, com /api apontando para a 5000
 | Banco (contas, times, pessoas e as tabelas das 7 engrenagens) | `shared/schema.ts`, `migrations/` | desenhado |
 | Conta e time: cadastro, entrar e sair, time com até 30 pessoas, link pessoal sem senha, novo link, tirar do time, começar com outro time | `server/rotas/`, `server/sessao.ts`, `client/src/telas/` | pronto, com testes de banco |
 | Diagnóstico: gestora e time respondem as 63 pelo app (cada toque salvo), resultado por engrenagem, faixa, foco e distância gestora × time; média do time só com 3 respostas | `server/rotas/diagnostico.ts`, `client/src/componentes/Questionario.tsx` | pronto, com testes de banco |
+| Rotina: combinados com dia, dono, horário e prova (toque ou foto); a semana em grade com aderência; a pessoa marca no celular, com foto reduzida no aparelho | `server/rotas/rotina.ts`, `shared/rotina.ts`, `shared/datas.ts`, `client/src/telas/Rotina.tsx` | pronto, com testes de banco |
 | App (moldura, Entrar, Time, Painel de exemplo, Diagnóstico, Cartas e missões, tela da pessoa do time) | `client/` | as outras telas estão no protótipo |
 
 ## Origem

@@ -24,3 +24,12 @@ export type Eu =
 
 export type PessoaDoTime = { id: number; nome: string; funcao: string | null; whatsapp: string | null; ehGestor: boolean; ativa: boolean; link: string | null };
 export type TimeDaConta = { id: number; nome: string; ativo: boolean; cicloInicio: string | null };
+
+export type Estado = "nao_se_aplica" | "futuro" | "pendente" | "feito" | "falta";
+export type Combinado = { id: number; nome: string; donoId: number; donoNome: string | null; horario: string; dias: number[]; prova: "toque" | "foto"; ativo: boolean; desde: string };
+export type Semana = {
+  segunda: string; hoje: string; dias: string[]; aderencia: number | null;
+  linhas: { combinadoId: number; donoId: number; estados: Estado[]; aderencia: number | null; faltas: number; combinado: Combinado; provas: Record<string, string> }[];
+};
+export type ItemDeHoje = Combinado & { estado: Estado; fotoUrl: string | null };
+export type Hoje = { hoje: string; itens: ItemDeHoje[] };

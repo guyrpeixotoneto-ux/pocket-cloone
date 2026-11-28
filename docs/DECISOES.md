@@ -26,6 +26,15 @@ Registro do que foi decidido com o dono, em 28/11/2026, ao desenhar o protótipo
 - A gestora vê a visão dela e a **média do time**, nunca a nota individual de alguém. A média só aparece com **3 respostas ou mais**, para ninguém ser identificado por exclusão.
 - O resultado usa o diagnóstico concluído mais recente de cada pessoa no time ativo. Concluir e responder de novo abre o próximo ciclo.
 
+## Rotina (28/11/2026)
+
+- Combinado tem nome, dono (alguém do time), horário-limite, dias da semana e prova: **um toque** ou **foto**.
+- Estado de cada dia: feito, não feito (passou do horário sem registro, ou a gestora marcou), pendente (hoje, antes do horário), futuro, ou não se aplica (fora dos dias ou antes de o combinado existir).
+- **Aderência** = feitos ÷ devidos. O ritmo do livro é 80%.
+- A pessoa marca só os combinados dela e só "feito" (e pode desfazer o de hoje). "Não feito" é registro da gestora.
+- "Hoje" é o dia em Brasília.
+- **Fotos de prova ficam no Postgres, provisoriamente**, reduzidas no aparelho (até 1280 px, JPEG 0,75). Só quem mandou e a gestora veem.
+
 ## Em aberto
 
 - **Preço** da assinatura e se há plano anual. A tela mostra "R$ —".
@@ -33,6 +42,7 @@ Registro do que foi decidido com o dono, em 28/11/2026, ao desenhar o protótipo
 - **Pagamento:** qual meio de pagamento e quem emite o recibo.
 - **WhatsApp:** qual serviço manda os lembretes e os links do time.
 - **Ponte com o Cloone:** se e quando a empresa poderá importar os dados do gestor.
+- **Armazenamento de arquivos:** tirar as fotos de prova do Postgres (Replit Object Storage, S3 ou outro).
 - **Recuperar senha:** depende do serviço de e-mail.
 - **Limite de tentativas no login:** ainda não existe; entra antes de abrir para clientes.
 - **Imagens das cartas:** as daqui são reduzidas (300 px). As originais estão em `docs/motor-da-excelencia/baralho-fisico/imagens/` no Cloone.
