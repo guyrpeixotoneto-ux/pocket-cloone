@@ -1,0 +1,49 @@
+# Roda em todo PR e em todo push na main. Para a main, é obrigatório passar
+# (regra de proteção configurada pelo dono: ver docs/OPERACAO.md).
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  verificar:
+    name: Verificar
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: pocket_teste
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 12
+    env:
+      TEST_DATABASE_URL: postgres://postgres:postgres@localhost:5432/pocket_teste
+    steps:
+      - uses: actions/checkout@v4
+      # A mesma versão do Replit (.replit: nodejs-20).
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - name: Instalar
+        run: npm ci
+      - name: Tipos
+        run: npm run check
+      - name: Migrations em dia com o schema
+        run: npm run migrations:conferir
+      - name: Testes (com banco)
+        run: npm test
+      - name: Build e smoke (o servidor sobe a partir do dist/)
+        run: npm run smoke

@@ -10,6 +10,7 @@ pessoal, sem senha.
 - **Decisões do produto:** [`docs/DECISOES.md`](docs/DECISOES.md)
 - **O que construir, em que ordem:** [`docs/PLANO.md`](docs/PLANO.md)
 - **Regras para quem programa aqui (pessoas e agentes):** [`AGENTS.md`](AGENTS.md)
+- **Como vai para produção e como saber quando quebra:** [`docs/OPERACAO.md`](docs/OPERACAO.md)
 
 ## Rodar
 
@@ -19,8 +20,7 @@ cp .env.example .env   # aponte DATABASE_URL para um Postgres
 npm run db:migrate
 npm test               # com TEST_DATABASE_URL, roda também os testes de banco
 npm run smoke          # build + sobe o servidor do dist e confere que responde
-npm run dev            # servidor na porta 5000
-npx vite               # app na porta 5173, com /api apontando para a 5000
+npm run dev            # app na porta 5000 e API na 5001, recarregando ao salvar
 ```
 
 ## O que já existe

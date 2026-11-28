@@ -2,6 +2,7 @@
 import express, { type NextFunction, type Request, type Response } from "express";
 import type { Db } from "./db.js";
 import { carregarSessao } from "./sessao.js";
+import { registrarErro } from "./monitoramento.js";
 import { registrarRotasDeConteudo } from "./rotas/conteudo.js";
 import { registrarRotasDeConta } from "./rotas/conta.js";
 import { registrarRotasDoTime } from "./rotas/time.js";
@@ -12,6 +13,17 @@ import { registrarRotasDaRotina } from "./rotas/rotina.js";
 export function criarApp(db: Db | null) {
   const app = express();
   app.disable("x-powered-by");
+  // No Replit o app fica atrás de um proxy; o IP e o https vêm dele.
+  app.set("trust proxy", 1);
+  app.use((_req, res, next) => {
+    res.set({
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "DENY",
+      "Referrer-Policy": "same-origin", // o link pessoal (/e/<token>) não vaza para outros sites
+      "Permissions-Policy": "geolocation=(), microphone=()",
+    });
+    next();
+  });
   app.use(express.json({ limit: "1mb" }));
 
   app.get("/api/saude", async (_req, res) => {
@@ -46,6 +58,8 @@ export function criarApp(db: Db | null) {
   app.use("/api", (_req, res) => res.status(404).json({ message: "Rota não encontrada" }));
   app.use((erro: unknown, _req: Request, res: Response, _next: NextFunction) => {
     console.error(erro);
+    const corpoInvalidoAntes = erro instanceof SyntaxError;
+    if (!corpoInvalidoAntes) registrarErro(erro);
     if (res.headersSent) return;
     const corpoInvalido = erro instanceof SyntaxError;
     res.status(corpoInvalido ? 400 : 500).json({ message: corpoInvalido ? "Corpo da requisição inválido" : "Algo deu errado. Tente de novo." });

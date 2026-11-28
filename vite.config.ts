@@ -7,5 +7,9 @@ export default defineConfig({
   root: "client",
   resolve: { alias: { "@shared": path.resolve(import.meta.dirname, "shared") } },
   build: { outDir: "../dist/client", emptyOutDir: true },
-  server: { proxy: { "/api": "http://localhost:5000", "/e/": "http://localhost:5000" } },
+  server: {
+    // A API roda ao lado (scripts/dev.mjs); o Replit expõe só a porta do app.
+    proxy: { "/api": `http://localhost:${process.env.PORTA_DA_API ?? "5001"}`, "/e/": `http://localhost:${process.env.PORTA_DA_API ?? "5001"}` },
+    allowedHosts: true,
+  },
 });
