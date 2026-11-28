@@ -8,6 +8,8 @@ import { conectar } from "../../server/db";
 import { criarApp } from "../../server/app";
 
 export const URL_DO_TESTE = process.env.TEST_DATABASE_URL;
+// No CI os testes de banco são obrigatórios: sem banco, falha em vez de pular em silêncio.
+if (process.env.CI && !URL_DO_TESTE) throw new Error("No CI, TEST_DATABASE_URL é obrigatório.");
 
 export async function subirServidor() {
   const { pool, db } = conectar(URL_DO_TESTE);

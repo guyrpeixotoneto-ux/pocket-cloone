@@ -1,3 +1,4 @@
+import "./monitoramento.js"; // primeiro: liga o Sentry antes de tudo
 import express from "express";
 import path from "node:path";
 import { fileURLToPath } from "node:url";

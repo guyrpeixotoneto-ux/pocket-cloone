@@ -1,5 +1,9 @@
 # Plano de construção
 
+Ordem combinada com o dono em 28/11/2026: primeiro o sistema completo, depois a preparação para venda,
+com um **piloto gratuito** (3 a 5 gestores) depois dos passos 4 e 5. Antes de tudo, o trilho
+(CI, proteção da main, homologação, Sentry e backup; ver `docs/OPERACAO.md`).
+
 Cada passo termina com algo que um gestor de verdade consegue usar. A ordem segue
 a Sequência do livro: primeiro a rotina, a meta por último.
 

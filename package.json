@@ -5,16 +5,19 @@
   "type": "module",
   "description": "A versão de bolso do método No Ritmo da Excelência, para o gestor e o time que ele lidera.",
   "scripts": {
-    "dev": "tsx watch server/index.ts",
+    "dev": "node scripts/dev.mjs",
     "build": "vite build && tsc -p tsconfig.server.json",
     "start": "NODE_ENV=production node dist/server/server/index.js",
     "check": "tsc --noEmit",
     "test": "vitest run",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "tsx server/migrar.ts",
-    "smoke": "npm run build && node scripts/smoke.mjs"
+    "smoke": "npm run build && node scripts/smoke.mjs",
+    "migrar:prod": "node dist/server/server/migrar.js",
+    "migrations:conferir": "node scripts/conferir-migrations.mjs"
   },
   "dependencies": {
+    "@sentry/node": "^8.55.2",
     "drizzle-orm": "^0.39.3",
     "express": "^5.0.1",
     "pg": "^8.16.3",

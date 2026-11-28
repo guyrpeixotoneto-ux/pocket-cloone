@@ -11,7 +11,7 @@ código, comentário, commit e texto de tela.
 | Testes | `npm test` (sem banco, os testes `*.db.test.ts` são pulados) · com banco: `TEST_DATABASE_URL=<banco descartável> npm test` — **o teste apaga o schema public desse banco** |
 | Tipos | `npm run check` |
 | Build | `npm run build` · **`npm run smoke`** sobe o servidor a partir do `dist/` e confere que responde: rode antes de pedir revisão |
-| Migration nova | mude `shared/schema.ts`, rode `npm run db:generate` e confira o `.sql` gerado |
+| Migration nova | mude `shared/schema.ts`, rode `npm run db:generate` e confira o `.sql` gerado · `npm run migrations:conferir` falha se faltar migration (o CI roda) · se o drizzle-kit parar numa pergunta (coluna renomeada?), gere em duas etapas: primeiro a remoção, depois o acréscimo |
 | Aplicar migrations | `npm run db:migrate` |
 
 ## A regra que não pode ser esquecida: isolamento por conta
@@ -45,6 +45,6 @@ da Área do Expert do Cloone. Os tokens estão em `client/src/estilo.css`. Tela 
 segue o protótipo; se ele não cobre o caso, use as mesmas peças (`cab`, `card`,
 `faixa-esc`, `pilulas`, `abas`).
 
-## Versionamento
+## Versionamento e entrega
 
-Branch por tarefa, PR em rascunho, nada direto na `main` depois do commit inicial.
+Branch por tarefa, PR em rascunho, nada direto na `main`. O CI (`.github/workflows/ci.yml`) precisa ficar verde. Homologação, produção, segredos e backup: [`docs/OPERACAO.md`](docs/OPERACAO.md).
