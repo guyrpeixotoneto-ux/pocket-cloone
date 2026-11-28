@@ -13,6 +13,13 @@ Registro do que foi decidido com o dono, em 28/11/2026, ao desenhar o protótipo
 | Escopo | Uma tela para cada uma das 7 engrenagens, mais Painel, Reunião, Evolução, Diagnóstico, Cartas, Time, Avisos, Conta e Primeiro acesso. | O dono pediu a versão completa. |
 | Fora da primeira versão | IA, várias unidades, permissões por cargo, integrações e app nativo. | Ficam no Cloone. |
 
+## Conta e time (28/11/2026)
+
+- A gestora entra com **e-mail e senha** (scrypt). A pessoa do time entra pelo **link pessoal** e fica logada 30 dias naquele aparelho.
+- **Novo link** derruba o antigo e as sessões abertas com ele. **Tirar do time** corta o acesso na hora.
+- **Começar com outro time** guarda o time anterior (inativo) e invalida os links dele.
+- Limite de **30 pessoas ativas** por time, contando a gestora.
+
 ## Em aberto
 
 - **Preço** da assinatura e se há plano anual. A tela mostra "R$ —".
@@ -20,4 +27,6 @@ Registro do que foi decidido com o dono, em 28/11/2026, ao desenhar o protótipo
 - **Pagamento:** qual meio de pagamento e quem emite o recibo.
 - **WhatsApp:** qual serviço manda os lembretes e os links do time.
 - **Ponte com o Cloone:** se e quando a empresa poderá importar os dados do gestor.
+- **Recuperar senha:** depende do serviço de e-mail.
+- **Limite de tentativas no login:** ainda não existe; entra antes de abrir para clientes.
 - **Imagens das cartas:** as daqui são reduzidas (300 px). As originais estão em `docs/motor-da-excelencia/baralho-fisico/imagens/` no Cloone.

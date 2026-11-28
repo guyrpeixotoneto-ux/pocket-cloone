@@ -17,6 +17,7 @@ pessoal, sem senha.
 npm install
 cp .env.example .env   # aponte DATABASE_URL para um Postgres
 npm run db:migrate
+npm test               # com TEST_DATABASE_URL, roda também os testes de banco
 npm run dev            # servidor na porta 5000
 npx vite               # app na porta 5173, com /api apontando para a 5000
 ```
@@ -28,8 +29,8 @@ npx vite               # app na porta 5173, com /api apontando para a 5000
 | Conteúdo do método (63 afirmações, faixas, 7 engrenagens, 56 cartas da edição 2, 7 missões) | `shared/conteudo/*.json` e `client/public/cartas/` | pronto |
 | Regras do método (percentual, faixas, foco, distância gestor × time, régua 0-1-3, aderência, Teste da Ordem, armadilha do herói, NPS) | `shared/motor.ts`, `shared/regras.ts` | pronto, com testes |
 | Banco (contas, times, pessoas e as tabelas das 7 engrenagens) | `shared/schema.ts`, `migrations/` | desenhado |
-| Servidor (`/api/saude`, `/api/conteudo/:tipo`) | `server/` | esqueleto |
-| App (moldura, Painel de exemplo, Diagnóstico, Cartas e missões) | `client/` | início; as outras telas estão no protótipo |
+| Conta e time: cadastro, entrar e sair, time com até 30 pessoas, link pessoal sem senha, novo link, tirar do time, começar com outro time | `server/rotas/`, `server/sessao.ts`, `client/src/telas/` | pronto, com testes de banco |
+| App (moldura, Entrar, Time, Painel de exemplo, Diagnóstico, Cartas e missões, tela da pessoa do time) | `client/` | as outras telas estão no protótipo |
 
 ## Origem
 

@@ -16,11 +16,11 @@ function Anel({ p }: { p: number }) {
   );
 }
 
-export function Painel() {
+export function Painel({ nome }: { nome: string }) {
   const g = geral(EXEMPLO_GESTOR), fr = maisFraca(EXEMPLO_GESTOR), dist = maiorDistancia(EXEMPLO_GESTOR, EXEMPLO_TIME);
   return (
     <>
-      <Cabeca ey="Ciclo 1 · semana 3 de 13" t1="Bom dia, Marina." t2="Seu motor nesta semana." sub="Dados de exemplo. O painel completo está no protótipo, em docs/prototipo/." />
+      <Cabeca ey="Ciclo 1 · semana 3 de 13" t1={`Bom dia, ${nome.split(" ")[0]}.`} t2="Seu motor nesta semana." sub="Dados de exemplo. O painel completo está no protótipo, em docs/prototipo/." />
       <section className="faixa-esc">
         <div>
           <span className="ey">Foco do trimestre</span>

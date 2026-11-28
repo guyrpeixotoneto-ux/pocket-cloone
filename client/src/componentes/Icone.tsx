@@ -17,6 +17,8 @@ const P: Record<string, string> = {
   conta: '<circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/>',
   x: '<path d="M18 6 6 18M6 6l12 12"/>',
   volta: '<path d="m15 18-6-6 6-6"/>',
+  link: '<path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>',
+  sair: '<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/>',
 };
 export function Icone({ nome, pequeno }: { nome: string; pequeno?: boolean }) {
   return <svg className={"i" + (pequeno ? " s" : "")} viewBox="0 0 24 24" aria-hidden="true" dangerouslySetInnerHTML={{ __html: P[nome] ?? "" }} />;

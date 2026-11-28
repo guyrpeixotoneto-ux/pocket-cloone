@@ -4,7 +4,8 @@ import { ENG } from "../conteudo";
 import type { ChaveEngrenagem } from "@shared/motor";
 import { Icone, MarcaCloone } from "./Icone";
 
-export function Moldura({ atual, children }: { atual: string; children: ReactNode }) {
+export function Moldura({ atual, nome, aoSair, children }: { atual: string; nome: string; aoSair: () => void; children: ReactNode }) {
+  const iniciais = nome.split(" ").filter(Boolean).map((x) => x[0]).slice(0, 2).join("").toUpperCase();
   const grupos = Object.keys(GRUPOS) as (keyof typeof GRUPOS)[];
   return (
     <div className="app">
@@ -31,8 +32,9 @@ export function Moldura({ atual, children }: { atual: string; children: ReactNod
           ))}
         </div>
         <div className="eu">
-          <span className="ax-av">MS</span>
-          <div style={{ minWidth: 0 }}><b>Marina Souza</b><span>Assinatura pessoal</span></div>
+          <span className="ax-av">{iniciais}</span>
+          <div style={{ minWidth: 0, flex: 1 }}><b>{nome}</b><span>Assinatura pessoal</span></div>
+          <button className="ib" onClick={aoSair} aria-label="Sair" title="Sair"><Icone nome="sair" pequeno /></button>
         </div>
       </aside>
       <div className="main">

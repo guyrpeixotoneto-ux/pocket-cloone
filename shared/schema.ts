@@ -12,7 +12,8 @@ const criadoEm = () => timestamp("criado_em", { withTimezone: true }).defaultNow
 export const contas = pgTable("contas", {
   id: serial("id").primaryKey(),
   nome: text("nome").notNull(),
-  email: text("email").notNull(),
+  email: text("email").notNull(), // sempre minúsculo, sem espaços
+  senhaHash: text("senha_hash").notNull(), // scrypt: "scrypt$<sal>$<hash>"
   whatsapp: text("whatsapp"),
   cargo: text("cargo"),
   assinaturaStatus: text("assinatura_status").notNull().default("teste"), // teste | ativa | cancelada | vencida
@@ -43,6 +44,21 @@ export const pessoas = pgTable("pessoas", {
   ativa: boolean("ativa").notNull().default(true),
   criadoEm: criadoEm(),
 }, (t) => [uniqueIndex("pessoas_link_un").on(t.linkToken), index("pessoas_conta_time_idx").on(t.contaId, t.timeId)]);
+
+/**
+ * Sessões. O cookie guarda o token; aqui fica só o sha256 dele.
+ * tipo "gestor": a dona da conta (pessoa_id é o registro de gestor no time ativo).
+ * tipo "pessoa": alguém do time que entrou pelo link pessoal; enxerga só o que é dela.
+ */
+export const sessoes = pgTable("sessoes", {
+  id: serial("id").primaryKey(),
+  tokenHash: text("token_hash").notNull(),
+  contaId: integer("conta_id").notNull().references(() => contas.id),
+  pessoaId: integer("pessoa_id").references(() => pessoas.id),
+  tipo: text("tipo").notNull(), // gestor | pessoa
+  expiraEm: timestamp("expira_em", { withTimezone: true }).notNull(),
+  criadoEm: criadoEm(),
+}, (t) => [uniqueIndex("sessoes_token_un").on(t.tokenHash), index("sessoes_conta_idx").on(t.contaId)]);
 
 // ---------- diagnóstico ----------
 export const diagnosticos = pgTable("diagnosticos", {
