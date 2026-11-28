@@ -1,47 +1,20 @@
 // Conta e time contra um Postgres de verdade.
 // Roda com TEST_DATABASE_URL apontando para um banco DESCARTÁVEL: o teste apaga o schema public.
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
-import type { AddressInfo } from "node:net";
-import type { Server } from "node:http";
-import { migrate } from "drizzle-orm/node-postgres/migrator";
-import { sql } from "drizzle-orm";
-import { conectar } from "../server/db";
-import { criarApp } from "../server/app";
+import { URL_DO_TESTE, navegador as nav0, subirServidor } from "./helpers/servidor";
 
-const URL_DO_TESTE = process.env.TEST_DATABASE_URL;
 const descrever = URL_DO_TESTE ? describe : describe.skip;
-
-let servidor: Server;
 let base = "";
 let fechar: () => Promise<void> = async () => {};
-
-/** Um navegador mínimo: guarda o cookie de sessão entre as chamadas. */
-function navegador() {
-  let cookie = "";
-  return async (caminho: string, init: RequestInit & { json?: unknown } = {}) => {
-    const headers: Record<string, string> = { ...(init.headers as Record<string, string>) };
-    if (cookie) headers.cookie = cookie;
-    if (init.json !== undefined) headers["content-type"] = "application/json";
-    const r = await fetch(base + caminho, { ...init, headers, body: init.json !== undefined ? JSON.stringify(init.json) : init.body, redirect: "manual" });
-    const sc = r.headers.get("set-cookie");
-    if (sc) cookie = sc.split(";")[0].endsWith("=") ? "" : sc.split(";")[0];
-    const texto = await r.text();
-    let corpo: any = null;
-    try { corpo = texto ? JSON.parse(texto) : null; } catch { corpo = texto; }
-    return { status: r.status, corpo, local: r.headers.get("location"), cookie: sc };
-  };
-}
+const navegador = () => nav0(() => base);
 
 const cadastro = (email: string, extra: Record<string, unknown> = {}) => ({ nome: "Marina Souza", email, senha: "senha-forte-1", nomeDoTime: "Loja Centro", ...extra });
 
 descrever("conta e time", () => {
   beforeAll(async () => {
-    const { pool, db } = conectar(URL_DO_TESTE);
-    await db!.execute(sql`drop schema if exists public cascade; drop schema if exists drizzle cascade; create schema public;`);
-    await migrate(db!, { migrationsFolder: "migrations" });
-    servidor = criarApp(db).listen(0);
-    base = `http://127.0.0.1:${(servidor.address() as AddressInfo).port}`;
-    fechar = async () => { servidor.close(); await pool!.end(); };
+    const s = await subirServidor();
+    base = s.base;
+    fechar = s.fechar;
   });
   afterAll(() => fechar());
 
