@@ -35,6 +35,15 @@ Registro do que foi decidido com o dono, em 28/11/2026, ao desenhar o protótipo
 - "Hoje" é o dia em Brasília.
 - **Fotos de prova ficam no Postgres, provisoriamente**, reduzidas no aparelho (até 1280 px, JPEG 0,75). Só quem mandou e a gestora veem.
 
+## Ações (28/11/2026)
+
+- Toda ação tem dono (alguém do time), prazo e a **prova combinada** na hora de abrir.
+- Só fica **feita** com prova registrada: um texto de verdade ou uma foto. Sem prova, continua aberta.
+- A gestora abre, edita e **reabre** quando a prova não confere, dizendo o que falta. O dono só começa e conclui.
+- Cada pessoa vê só as ações dela. A gestora vê todas.
+- Ações nascem de: reunião, rotina que falhou, diagnóstico, carta, cliente, auditoria, conversa 1:1 ou outro. A origem fica registrada (ex.: qual combinado, qual carta).
+- Pede atenção: vencida, vence hoje ou vence amanhã.
+
 ## Em aberto
 
 - **Preço** da assinatura e se há plano anual. A tela mostra "R$ —".

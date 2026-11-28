@@ -20,7 +20,7 @@ const publico = (c: typeof combinados.$inferSelect, donoNome?: string) => ({
 });
 
 /** A pessoa é do time ativo desta conta e está ativa? (o dono do combinado precisa ser) */
-async function pessoaDoTime(db: Db, contaId: number, timeId: number, pessoaId: number) {
+export async function pessoaDoTime(db: Db, contaId: number, timeId: number, pessoaId: number) {
   const [p] = await db.select().from(pessoas).where(and(eq(pessoas.id, pessoaId), eq(pessoas.contaId, contaId), eq(pessoas.timeId, timeId), eq(pessoas.ativa, true))).limit(1);
   return p ?? null;
 }

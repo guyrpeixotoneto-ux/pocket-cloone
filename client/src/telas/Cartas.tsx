@@ -4,11 +4,13 @@ import { CARTAS, MISSOES, ENG, type Carta } from "../conteudo";
 import { Cabeca } from "../componentes/Moldura";
 import { CartaFisica, MissaoFisica } from "../componentes/CartaFisica";
 import { Icone } from "../componentes/Icone";
+import { NovaAcao, type RascunhoDeAcao } from "../componentes/ModaisDeAcao";
 
 export function Cartas() {
   const [aba, setAba] = useState<"cartas" | "missoes">("cartas");
   const [filtro, setFiltro] = useState<ChaveEngrenagem | "todas">("todas");
   const [aberta, setAberta] = useState<Carta | null>(null);
+  const [rascunho, setRascunho] = useState<RascunhoDeAcao | null>(null);
   const lista = CARTAS.filter((c) => filtro === "todas" || c.engrenagem === filtro);
   return (
     <>
@@ -45,9 +47,13 @@ export function Cartas() {
                 <div className="bloco"><h4>Erro comum</h4><p>{aberta.erroComum}</p></div>
               </div>
             </div>
+            <div className="dlg-p">
+              <button className="bt" onClick={() => { setRascunho({ titulo: aberta.comoAplicar[0], origem: "carta", origemRef: `carta:${aberta.id}` }); setAberta(null); }}>Transformar em ação</button>
+            </div>
           </div>
         </div>
       )}
+      {rascunho && <NovaAcao rascunho={rascunho} aoFechar={() => setRascunho(null)} aoCriar={() => { setRascunho(null); location.hash = "acoes"; }} />}
     </>
   );
 }

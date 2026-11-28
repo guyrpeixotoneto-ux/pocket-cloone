@@ -3,6 +3,7 @@ import { NOMES_DOS_DIAS, somarDias } from "@shared/datas";
 import { api, ErroDaApi, type Estado, type PessoaDoTime, type Semana } from "../api";
 import { Cabeca } from "../componentes/Moldura";
 import { Icone } from "../componentes/Icone";
+import { NovaAcao, type RascunhoDeAcao } from "../componentes/ModaisDeAcao";
 
 const dm = (iso: string) => iso.slice(8, 10) + "/" + iso.slice(5, 7);
 const ROTULO: Record<Estado, string> = { feito: "feito", falta: "não feito", pendente: "pendente", futuro: "ainda não chegou", nao_se_aplica: "não é deste dia" };
@@ -12,6 +13,7 @@ export function Rotina() {
   const [s, setS] = useState<Semana | null>(null);
   const [pessoas, setPessoas] = useState<PessoaDoTime[]>([]);
   const [novo, setNovo] = useState(false);
+  const [rascunho, setRascunho] = useState<RascunhoDeAcao | null>(null);
   const [erro, setErro] = useState("");
 
   async function carregar(seg = segunda) {
@@ -104,6 +106,9 @@ export function Rotina() {
                     })}
                     <td className="num" style={{ whiteSpace: "nowrap" }}>
                       {l.aderencia === null ? "—" : <><span className="mini-bar"><i style={{ width: l.aderencia + "%", background: l.aderencia < 80 ? "var(--al)" : "var(--ok)" }} /></span> {l.aderencia}%</>}
+                      {l.faltas > 0 && (
+                        <div><button className="lnk" style={{ fontSize: 12, marginTop: 4 }} onClick={() => setRascunho({ titulo: `Descobrir por que "${l.combinado.nome}" não acontece`, donoId: l.donoId, origem: "rotina", origemRef: `combinado:${l.combinadoId}`, provaCombinada: "Causa anotada e o combinado feito na semana seguinte" })}>Virar ação</button></div>
+                      )}
                     </td>
                   </tr>
                 ))}
@@ -114,6 +119,7 @@ export function Rotina() {
       </section>
       <p className="nota" style={{ marginTop: -8 }}>Combinado que pede foto só fica feito com a foto, que a pessoa manda pelo celular. Você pode registrar "não feito" em qualquer um.</p>
 
+      {rascunho && <NovaAcao rascunho={rascunho} aoFechar={() => setRascunho(null)} aoCriar={() => { setRascunho(null); location.hash = "acoes"; }} />}
       {novo && <NovoCombinado pessoas={pessoas} aoFechar={() => setNovo(false)} aoSalvar={() => { setNovo(false); void carregar(); }} />}
     </>
   );

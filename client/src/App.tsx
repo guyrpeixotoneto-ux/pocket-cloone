@@ -7,6 +7,7 @@ import { Diagnostico } from "./telas/Diagnostico";
 import { Cartas } from "./telas/Cartas";
 import { Time } from "./telas/Time";
 import { Rotina } from "./telas/Rotina";
+import { Acoes } from "./telas/Acoes";
 import { Entrar } from "./telas/Entrar";
 import { Hoje } from "./telas/Hoje";
 import { EmConstrucao } from "./telas/EmConstrucao";
@@ -47,6 +48,7 @@ export function App() {
     : rota === "diagnostico" ? <Diagnostico />
     : rota === "cartas" ? <Cartas />
     : rota === "rotina" ? <Rotina />
+    : rota === "acoes" ? <Acoes />
     : rota === "time" ? <Time eu={eu} aoTrocarDeTime={carregarEu} />
     : <EmConstrucao nome={ROTAS.find((r) => r.chave === rota)!.nome} />;
   return <Moldura atual={rota} nome={eu.conta.nome} aoSair={sair}>{tela}</Moldura>;
