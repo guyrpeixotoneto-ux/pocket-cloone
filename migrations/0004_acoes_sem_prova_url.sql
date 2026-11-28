@@ -1,0 +1,1 @@
+ALTER TABLE "acoes" DROP COLUMN "prova_url";

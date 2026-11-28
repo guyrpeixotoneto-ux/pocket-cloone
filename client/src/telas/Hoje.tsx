@@ -3,6 +3,7 @@ import { api, type Eu } from "../api";
 import { MarcaCloone } from "../componentes/Icone";
 import { Questionario } from "../componentes/Questionario";
 import { RotinaDeHoje } from "../componentes/RotinaDeHoje";
+import { AcoesDaPessoa } from "../componentes/AcoesDaPessoa";
 
 type Situacao = { ultimoConcluidoEm: string | null; respondidasEmAndamento: number };
 
@@ -45,6 +46,7 @@ export function Hoje({ eu, aoSair }: { eu: Extract<Eu, { tipo: "pessoa" }>; aoSa
                 </div>
               )}
               <RotinaDeHoje aoCarregar={(n) => setTemRotina(n > 0)} />
+              <AcoesDaPessoa />
               {temRotina === false && (
                 <div className="tarefa"><div className="t"><b>Nada para você hoje.</b><span>Sua rotina aparece aqui quando {eu.gestora} combinar algo com você.</span></div></div>
               )}

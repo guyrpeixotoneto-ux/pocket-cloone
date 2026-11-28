@@ -45,3 +45,18 @@ export const execucaoSchema = z.object({
   arquivoId: z.number().int().positive().optional(),
   observacao: z.string().trim().max(280).optional(),
 });
+
+export const acaoSchema = z.object({
+  titulo: z.string().trim().min(5, "Diga o que vai ser feito").max(160),
+  donoId: z.number().int().positive("Escolha quem é o dono"),
+  prazo: z.string().refine(ehData, "Escolha o prazo"),
+  provaCombinada: z.string().trim().min(3, "Diga como vamos saber que foi feito").max(160),
+  origem: z.enum(["reuniao", "rotina", "diagnostico", "carta", "cliente", "auditoria", "um_a_um", "outro"]),
+  origemRef: z.string().trim().max(60).optional(),
+});
+export const acaoEdicaoSchema = acaoSchema.partial().extend({ status: z.enum(["a_fazer", "fazendo"]).optional() });
+export const concluirAcaoSchema = z.object({
+  provaRegistrada: z.string().trim().max(400).optional(),
+  arquivoId: z.number().int().positive().optional(),
+});
+export const reabrirAcaoSchema = z.object({ motivo: z.string().trim().min(3, "Diga por que a prova não confere").max(280) });

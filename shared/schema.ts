@@ -132,10 +132,14 @@ export const acoes = pgTable("acoes", {
   prazo: date("prazo").notNull(),
   status: text("status").notNull().default("a_fazer"), // a_fazer | fazendo | feita
   origem: text("origem").notNull(), // reuniao | rotina | diagnostico | carta | cliente | auditoria | um_a_um | outro
+  origemRef: text("origem_ref"), // de onde veio: "combinado:12", "carta:acoes-03", "engrenagem:acoes"
   provaCombinada: text("prova_combinada").notNull(),
   provaRegistrada: text("prova_registrada"),
-  provaUrl: text("prova_url"),
+  arquivoId: integer("arquivo_id").references(() => arquivos.id), // foto da prova, se houver
+  criadaPor: integer("criada_por").references(() => pessoas.id),
+  concluidaPor: integer("concluida_por").references(() => pessoas.id),
   concluidaEm: timestamp("concluida_em", { withTimezone: true }),
+  motivoDaReabertura: text("motivo_da_reabertura"), // quando a gestora diz que a prova não confere
   criadoEm: criadoEm(),
 }, (t) => [index("acoes_conta_idx").on(t.contaId, t.timeId, t.status)]);
 

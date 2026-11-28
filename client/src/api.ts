@@ -33,3 +33,10 @@ export type Semana = {
 };
 export type ItemDeHoje = Combinado & { estado: Estado; fotoUrl: string | null };
 export type Hoje = { hoje: string; itens: ItemDeHoje[] };
+
+export type SituacaoDoPrazo = "feita" | "vencida" | "vence_hoje" | "vence_amanha" | "no_prazo";
+export type Acao = {
+  id: number; titulo: string; donoId: number; donoNome: string; prazo: string; status: "a_fazer" | "fazendo" | "feita";
+  situacao: SituacaoDoPrazo; origem: string; origemRef: string | null; provaCombinada: string; provaRegistrada: string | null;
+  fotoUrl: string | null; concluidaEm: string | null; motivoDaReabertura: string | null;
+};

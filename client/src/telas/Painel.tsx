@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { ENGRENAGENS, type ChaveEngrenagem, type Resultado } from "@shared/motor";
-import { api, type Hoje, type Semana } from "../api";
+import { api, type Acao, type Hoje, type Semana } from "../api";
+import { ChipDoPrazo } from "./Acoes";
 import { ENG } from "../conteudo";
 import { Cabeca } from "../componentes/Moldura";
 import type { ResultadoDaApi } from "./Diagnostico";
@@ -55,6 +56,21 @@ function RotinaNoPainel() {
   );
 }
 
+/** Ações vencidas ou vencendo, no Painel. */
+function AcoesNoPainel() {
+  const [lista, setLista] = useState<Acao[] | null>(null);
+  useEffect(() => { api<Acao[]>("/api/acoes?filtro=atencao").then(setLista).catch(() => setLista([])); }, []);
+  if (!lista || lista.length === 0) return null;
+  return (
+    <section className="card">
+      <div className="card-h"><h3>Ações que pedem atenção</h3><a className="lnk" href="#acoes">Ver todas</a></div>
+      <div className="card-c" style={{ paddingTop: 6 }}>
+        {lista.map((a) => <div className="linha" key={a.id}><div className="t"><b>{a.titulo}</b><span>{a.donoNome.split(" ")[0]} · prova: {a.provaCombinada}</span></div><ChipDoPrazo a={a} /></div>)}
+      </div>
+    </section>
+  );
+}
+
 function maisForte(r: Resultado): ChaveEngrenagem {
   return ENGRENAGENS.reduce((m, e) => (r[e.chave] > r[m] ? e.chave : m), ENGRENAGENS[0].chave);
 }
@@ -79,6 +95,7 @@ export function Painel({ nome }: { nome: string }) {
           <a className="bt cl" href="#diagnostico">Fazer o diagnóstico</a>
         </section>
         <RotinaNoPainel />
+        <AcoesNoPainel />
       </>
     );
   }
@@ -134,6 +151,7 @@ export function Painel({ nome }: { nome: string }) {
         </div>
       </section>
       <RotinaNoPainel />
+      <AcoesNoPainel />
     </>
   );
 }
