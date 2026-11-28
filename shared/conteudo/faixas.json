@@ -1,0 +1,35 @@
+{
+ "versao": "2026.11-ed2",
+ "faixas": [
+  {
+   "min": 0,
+   "max": 54,
+   "nome": "Fundação"
+  },
+  {
+   "min": 55,
+   "max": 64,
+   "nome": "Sincronização"
+  },
+  {
+   "min": 65,
+   "max": 74,
+   "nome": "Tração"
+  },
+  {
+   "min": 75,
+   "max": 84,
+   "nome": "Ritmo"
+  },
+  {
+   "min": 85,
+   "max": 94,
+   "nome": "Excelência"
+  },
+  {
+   "min": 95,
+   "max": 100,
+   "nome": "Referência"
+  }
+ ]
+}

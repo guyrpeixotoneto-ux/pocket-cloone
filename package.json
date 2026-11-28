@@ -1,0 +1,37 @@
+{
+  "name": "pocket-cloone",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A versão de bolso do método No Ritmo da Excelência, para o gestor e o time que ele lidera.",
+  "scripts": {
+    "dev": "tsx watch server/index.ts",
+    "build": "vite build && tsc -p tsconfig.server.json",
+    "start": "NODE_ENV=production node dist/server/server/index.js",
+    "check": "tsc --noEmit",
+    "test": "vitest run",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "tsx server/migrar.ts"
+  },
+  "dependencies": {
+    "drizzle-orm": "^0.39.3",
+    "express": "^5.0.1",
+    "pg": "^8.16.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.0",
+    "@types/pg": "^8.11.10",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.7.0",
+    "drizzle-kit": "^0.30.4",
+    "tsx": "^4.20.5",
+    "typescript": "5.6.3",
+    "vite": "^7.3.8",
+    "vitest": "^4.1.5"
+  }
+}

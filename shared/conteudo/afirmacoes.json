@@ -1,0 +1,336 @@
+{
+ "versao": "2026.11-ed2",
+ "escala": [
+  "Discordo totalmente",
+  "Discordo",
+  "Neutro",
+  "Concordo",
+  "Concordo totalmente"
+ ],
+ "manchetes": {
+  "rotina": "A Rotina da Gestão está implantada e acontece com disciplina.",
+  "equipe": "A Equipe está alinhada, preparada e sabe exatamente o seu papel.",
+  "cliente": "O Cliente influencia continuamente as decisões da empresa.",
+  "acoes": "A empresa transforma decisões em execução.",
+  "padrao": "Os padrões garantem que a operação funcione sempre da mesma forma.",
+  "auditoria": "A empresa verifica continuamente se o sistema está funcionando.",
+  "meta": "As metas direcionam todas as decisões da empresa."
+ },
+ "afirmacoes": [
+  {
+   "id": "rotina-1",
+   "engrenagem": "rotina",
+   "texto": "As lideranças realizam uma reunião semanal de alinhamento de prioridades."
+  },
+  {
+   "id": "rotina-2",
+   "engrenagem": "rotina",
+   "texto": "As reuniões diária, semanal e mensal acontecem conforme a cadência definida."
+  },
+  {
+   "id": "rotina-3",
+   "engrenagem": "rotina",
+   "texto": "Todas as reuniões possuem pauta definida e indicadores claros antes do início."
+  },
+  {
+   "id": "rotina-4",
+   "engrenagem": "rotina",
+   "texto": "As rotinas são cumpridas também nas semanas ruins."
+  },
+  {
+   "id": "rotina-5",
+   "engrenagem": "rotina",
+   "texto": "Cada pessoa sabe quais rotinas são dela e em que horário."
+  },
+  {
+   "id": "rotina-6",
+   "engrenagem": "rotina",
+   "texto": "As rotinas são monitoradas e cumpridas de forma consistente."
+  },
+  {
+   "id": "rotina-7",
+   "engrenagem": "rotina",
+   "texto": "As rotinas possuem um padrão claro e documentado de execução."
+  },
+  {
+   "id": "rotina-8",
+   "engrenagem": "rotina",
+   "texto": "As rotinas estão claramente alinhadas às metas estratégicas do negócio."
+  },
+  {
+   "id": "rotina-9",
+   "engrenagem": "rotina",
+   "texto": "A empresa consegue manter o ritmo mesmo sem a presença do dono."
+  },
+  {
+   "id": "equipe-1",
+   "engrenagem": "equipe",
+   "texto": "O organograma está atualizado."
+  },
+  {
+   "id": "equipe-2",
+   "engrenagem": "equipe",
+   "texto": "As responsabilidades de cada função estão claramente definidas e são conhecidas pelos colaboradores."
+  },
+  {
+   "id": "equipe-3",
+   "engrenagem": "equipe",
+   "texto": "Cada colaborador conhece suas metas e os indicadores pelos quais é avaliado."
+  },
+  {
+   "id": "equipe-4",
+   "engrenagem": "equipe",
+   "texto": "O eNPS da equipe é acompanhado regularmente."
+  },
+  {
+   "id": "equipe-5",
+   "engrenagem": "equipe",
+   "texto": "As conversas de feedback um a um acontecem regularmente."
+  },
+  {
+   "id": "equipe-6",
+   "engrenagem": "equipe",
+   "texto": "Os treinamentos são planejados de acordo com as necessidades da operação."
+  },
+  {
+   "id": "equipe-7",
+   "engrenagem": "equipe",
+   "texto": "Os líderes realizam ações contínuas de desenvolvimento da equipe."
+  },
+  {
+   "id": "equipe-8",
+   "engrenagem": "equipe",
+   "texto": "O reconhecimento reforça comportamentos alinhados aos valores e ao método da empresa."
+  },
+  {
+   "id": "equipe-9",
+   "engrenagem": "equipe",
+   "texto": "A operação funciona mesmo na ausência da liderança direta."
+  },
+  {
+   "id": "cliente-1",
+   "engrenagem": "cliente",
+   "texto": "Existe um processo estruturado para ouvir clientes."
+  },
+  {
+   "id": "cliente-2",
+   "engrenagem": "cliente",
+   "texto": "A satisfação dos clientes é medida regularmente."
+  },
+  {
+   "id": "cliente-3",
+   "engrenagem": "cliente",
+   "texto": "Todas as reclamações dos clientes são registradas."
+  },
+  {
+   "id": "cliente-4",
+   "engrenagem": "cliente",
+   "texto": "As reclamações relevantes geram planos de ação."
+  },
+  {
+   "id": "cliente-5",
+   "engrenagem": "cliente",
+   "texto": "As ações abertas a partir do cliente são concluídas."
+  },
+  {
+   "id": "cliente-6",
+   "engrenagem": "cliente",
+   "texto": "A liderança acompanha regularmente os indicadores de experiência do cliente."
+  },
+  {
+   "id": "cliente-7",
+   "engrenagem": "cliente",
+   "texto": "A escuta do cliente tem data marcada: acontece em ritmo fixo, não quando sobra tempo."
+  },
+  {
+   "id": "cliente-8",
+   "engrenagem": "cliente",
+   "texto": "Existe um plano contínuo para melhorar o NPS e a satisfação dos clientes."
+  },
+  {
+   "id": "cliente-9",
+   "engrenagem": "cliente",
+   "texto": "Os feedbacks dos clientes são utilizados para melhorar a operação."
+  },
+  {
+   "id": "acoes-1",
+   "engrenagem": "acoes",
+   "texto": "Todas as ações possuem responsável."
+  },
+  {
+   "id": "acoes-2",
+   "engrenagem": "acoes",
+   "texto": "Todas as ações possuem prazo definido."
+  },
+  {
+   "id": "acoes-3",
+   "engrenagem": "acoes",
+   "texto": "Todas as ações possuem prioridade definida."
+  },
+  {
+   "id": "acoes-4",
+   "engrenagem": "acoes",
+   "texto": "As ações têm origem em reuniões, auditorias, indicadores ou feedbacks."
+  },
+  {
+   "id": "acoes-5",
+   "engrenagem": "acoes",
+   "texto": "As ações são acompanhadas regularmente até sua conclusão."
+  },
+  {
+   "id": "acoes-6",
+   "engrenagem": "acoes",
+   "texto": "As ações em atraso possuem plano de recuperação."
+  },
+  {
+   "id": "acoes-7",
+   "engrenagem": "acoes",
+   "texto": "Os problemas recorrentes geram ações para eliminar sua causa raiz."
+  },
+  {
+   "id": "acoes-8",
+   "engrenagem": "acoes",
+   "texto": "A maior parte das ações é concluída dentro do prazo."
+  },
+  {
+   "id": "acoes-9",
+   "engrenagem": "acoes",
+   "texto": "O que é combinado vira feito, sem depender da cobrança do dono."
+  },
+  {
+   "id": "padrao-1",
+   "engrenagem": "padrao",
+   "texto": "Os processos críticos estão documentados."
+  },
+  {
+   "id": "padrao-2",
+   "engrenagem": "padrao",
+   "texto": "Cada padrão escrito tem um responsável."
+  },
+  {
+   "id": "padrao-3",
+   "engrenagem": "padrao",
+   "texto": "Os colaboradores conhecem e têm acesso aos padrões."
+  },
+  {
+   "id": "padrao-4",
+   "engrenagem": "padrao",
+   "texto": "Os padrões são utilizados diariamente."
+  },
+  {
+   "id": "padrao-5",
+   "engrenagem": "padrao",
+   "texto": "Os treinamentos são realizados com base nos padrões."
+  },
+  {
+   "id": "padrao-6",
+   "engrenagem": "padrao",
+   "texto": "As auditorias verificam o cumprimento dos padrões."
+  },
+  {
+   "id": "padrao-7",
+   "engrenagem": "padrao",
+   "texto": "As melhorias aprovadas resultam na atualização dos padrões."
+  },
+  {
+   "id": "padrao-8",
+   "engrenagem": "padrao",
+   "texto": "Os padrões possuem controle de versão e revisão."
+  },
+  {
+   "id": "padrao-9",
+   "engrenagem": "padrao",
+   "texto": "A operação depende do sistema, e não da memória das pessoas."
+  },
+  {
+   "id": "auditoria-1",
+   "engrenagem": "auditoria",
+   "texto": "Existe um calendário de auditorias definido e seguido."
+  },
+  {
+   "id": "auditoria-2",
+   "engrenagem": "auditoria",
+   "texto": "Todas as auditorias seguem critérios padronizados."
+  },
+  {
+   "id": "auditoria-3",
+   "engrenagem": "auditoria",
+   "texto": "As evidências das auditorias são registradas."
+  },
+  {
+   "id": "auditoria-4",
+   "engrenagem": "auditoria",
+   "texto": "Todo desvio encontrado gera plano de ação."
+  },
+  {
+   "id": "auditoria-5",
+   "engrenagem": "auditoria",
+   "texto": "As auditorias utilizam indicadores para avaliar a operação."
+  },
+  {
+   "id": "auditoria-6",
+   "engrenagem": "auditoria",
+   "texto": "A evolução dos resultados das auditorias é acompanhada ao longo do tempo."
+  },
+  {
+   "id": "auditoria-7",
+   "engrenagem": "auditoria",
+   "texto": "Os resultados das unidades são comparados entre si."
+  },
+  {
+   "id": "auditoria-8",
+   "engrenagem": "auditoria",
+   "texto": "Quando a próxima auditoria chega, as ações da anterior já estão fechadas."
+  },
+  {
+   "id": "auditoria-9",
+   "engrenagem": "auditoria",
+   "texto": "As auditorias promovem a melhoria contínua da operação."
+  },
+  {
+   "id": "meta-1",
+   "engrenagem": "meta",
+   "texto": "Existem indicadores estratégicos definidos."
+  },
+  {
+   "id": "meta-2",
+   "engrenagem": "meta",
+   "texto": "Existem metas claras para os principais indicadores."
+  },
+  {
+   "id": "meta-3",
+   "engrenagem": "meta",
+   "texto": "Os responsáveis conhecem seus indicadores e metas."
+  },
+  {
+   "id": "meta-4",
+   "engrenagem": "meta",
+   "texto": "Os indicadores são atualizados na frequência definida."
+  },
+  {
+   "id": "meta-5",
+   "engrenagem": "meta",
+   "texto": "Cada meta está desdobrada até o número de hoje, considerando a sazonalidade e os dias de operação."
+  },
+  {
+   "id": "meta-6",
+   "engrenagem": "meta",
+   "texto": "Os resultados são acompanhados nas reuniões de gestão."
+  },
+  {
+   "id": "meta-7",
+   "engrenagem": "meta",
+   "texto": "Os desvios em relação às metas geram planos de ação."
+  },
+  {
+   "id": "meta-8",
+   "engrenagem": "meta",
+   "texto": "Os indicadores são utilizados para apoiar a tomada de decisão."
+  },
+  {
+   "id": "meta-9",
+   "engrenagem": "meta",
+   "texto": "As metas e os indicadores são revisados periodicamente."
+  }
+ ]
+}
