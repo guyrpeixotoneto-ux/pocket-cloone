@@ -35,6 +35,8 @@ O cliente é uma pessoa. A conta dela é o limite de isolamento: **toda tabela t
 - O baralho é a **edição 2**: 56 cartas, 8 por engrenagem, e 7 missões. A edição de 77 cartas não é usada aqui.
 - Ação só fica "feita" com prova. A régua de auditoria só aceita 0, 1 ou 3.
 - Antes de mostrar cobrança de meta, passe pelo Teste da Ordem (`testeDaOrdem`).
+- "Hoje" é o dia em Brasília (`agoraNoFuso` em `shared/datas.ts`), nunca `new Date()` cru. Datas trafegam como `AAAA-MM-DD`.
+- Na rotina, a pessoa marca só os combinados dela e só "feito"; "não feito" é registro da gestora. Combinado com prova "foto" só fica feito com a foto.
 
 ## Visual
 

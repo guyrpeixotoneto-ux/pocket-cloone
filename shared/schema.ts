@@ -4,7 +4,9 @@
 // limite de isolamento: toda tabela tem `conta_id` e toda consulta filtra por
 // ele (ver AGENTS.md). Uma conta pode liderar vários times ao longo do tempo
 // (troca de emprego); só um fica ativo, e o histórico dos outros fica guardado.
-import { pgTable, serial, integer, text, boolean, timestamp, date, jsonb, numeric, uniqueIndex, index } from "drizzle-orm/pg-core";
+import { pgTable, serial, integer, text, boolean, timestamp, date, jsonb, numeric, uniqueIndex, index, customType } from "drizzle-orm/pg-core";
+
+const bytea = customType<{ data: Buffer; driverData: Buffer }>({ dataType: () => "bytea" });
 
 const criadoEm = () => timestamp("criado_em", { withTimezone: true }).defaultNow().notNull();
 
@@ -101,10 +103,24 @@ export const execucoes = pgTable("execucoes", {
   combinadoId: integer("combinado_id").notNull().references(() => combinados.id),
   dia: date("dia").notNull(),
   feito: boolean("feito").notNull(),
-  provaUrl: text("prova_url"),
+  arquivoId: integer("arquivo_id").references(() => arquivos.id), // a foto da prova
+  observacao: text("observacao"),
   marcadoPor: integer("marcado_por").references(() => pessoas.id),
   marcadoEm: timestamp("marcado_em", { withTimezone: true }).defaultNow().notNull(),
 }, (t) => [uniqueIndex("execucoes_un").on(t.combinadoId, t.dia)]);
+
+/**
+ * Fotos de prova. Provisório: ficam no Postgres, já reduzidas no aparelho
+ * (até 1280 px, ~150 KB). Quando houver armazenamento de arquivos, migra.
+ */
+export const arquivos = pgTable("arquivos", {
+  id: serial("id").primaryKey(),
+  contaId: integer("conta_id").notNull().references(() => contas.id),
+  enviadoPor: integer("enviado_por").references(() => pessoas.id),
+  tipo: text("tipo").notNull(), // image/jpeg | image/png | image/webp
+  bytes: bytea("bytes").notNull(),
+  criadoEm: criadoEm(),
+}, (t) => [index("arquivos_conta_idx").on(t.contaId)]);
 
 // ---------- ações ----------
 export const acoes = pgTable("acoes", {

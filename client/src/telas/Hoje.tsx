@@ -2,15 +2,17 @@ import { useEffect, useState } from "react";
 import { api, type Eu } from "../api";
 import { MarcaCloone } from "../componentes/Icone";
 import { Questionario } from "../componentes/Questionario";
+import { RotinaDeHoje } from "../componentes/RotinaDeHoje";
 
 type Situacao = { ultimoConcluidoEm: string | null; respondidasEmAndamento: number };
 
-/** O que a pessoa do time vê no celular. A rotina dela chega no passo 3 do plano. */
+/** O que a pessoa do time vê no celular: a rotina de hoje e o convite do diagnóstico. */
 export function Hoje({ eu, aoSair }: { eu: Extract<Eu, { tipo: "pessoa" }>; aoSair: () => void }) {
   const primeiro = eu.pessoa.nome.split(" ")[0];
   const [situacao, setSituacao] = useState<Situacao | null>(null);
   const [respondendo, setRespondendo] = useState(false);
   const [acabou, setAcabou] = useState(false);
+  const [temRotina, setTemRotina] = useState<boolean | null>(null);
 
   useEffect(() => { api<Situacao>("/api/diagnosticos/situacao").then(setSituacao).catch(() => setSituacao(null)); }, []);
 
@@ -42,7 +44,10 @@ export function Hoje({ eu, aoSair }: { eu: Extract<Eu, { tipo: "pessoa" }>; aoSa
                   <button className="bt pq" onClick={() => setRespondendo(true)}>{situacao.respondidasEmAndamento > 0 ? "Continuar" : "Responder"}</button>
                 </div>
               )}
-              <div className="tarefa"><div className="t"><b>Você está no time de {eu.gestora}.</b><span>Sua rotina e suas ações aparecem aqui assim que ela combinar a primeira.</span></div></div>
+              <RotinaDeHoje aoCarregar={(n) => setTemRotina(n > 0)} />
+              {temRotina === false && (
+                <div className="tarefa"><div className="t"><b>Nada para você hoje.</b><span>Sua rotina aparece aqui quando {eu.gestora} combinar algo com você.</span></div></div>
+              )}
               <p className="nota">Guarde este link: ele é só seu. Se trocar de celular, peça um novo para {eu.gestora}.</p>
               <button className="bt fan" onClick={aoSair}>Sair deste aparelho</button>
             </>

@@ -15,6 +15,20 @@
       "when": 1795874865369,
       "tag": "0001_conta_e_sessoes",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1795898185334,
+      "tag": "0002_sem_prova_url",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1795898188963,
+      "tag": "0003_prova_da_execucao",
+      "breakpoints": true
     }
   ]
 }

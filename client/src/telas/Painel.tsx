@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { ENGRENAGENS, type ChaveEngrenagem, type Resultado } from "@shared/motor";
-import { api } from "../api";
+import { api, type Hoje, type Semana } from "../api";
 import { ENG } from "../conteudo";
 import { Cabeca } from "../componentes/Moldura";
 import type { ResultadoDaApi } from "./Diagnostico";
@@ -12,6 +12,46 @@ function Anel({ p }: { p: number }) {
       <circle cx="84" cy="84" r={r} fill="none" stroke="var(--nevoa2)" strokeWidth="13" />
       <circle cx="84" cy="84" r={r} fill="none" stroke="var(--roxo)" strokeWidth="13" strokeLinecap="round" strokeDasharray={c.toFixed(1)} strokeDashoffset={(c * (1 - p / 100)).toFixed(1)} />
     </svg>
+  );
+}
+
+const ESTADO_CHIP: Record<string, [string, string]> = { feito: ["ok", "feito"], falta: ["mal", "não feito"], pendente: ["", "pendente"] };
+
+/** A rotina de hoje e a aderência da semana, no Painel. */
+function RotinaNoPainel() {
+  const [h, setH] = useState<Hoje | null>(null);
+  const [sem, setSem] = useState<Semana | null>(null);
+  useEffect(() => {
+    api<Hoje>("/api/rotina/hoje").then(setH).catch(() => undefined);
+    api<Semana>("/api/rotina/semana").then(setSem).catch(() => undefined);
+  }, []);
+  if (!h || !sem) return null;
+  if (sem.linhas.length === 0) {
+    return (
+      <section className="card"><div className="card-c" style={{ display: "flex", gap: 16, alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", paddingTop: 20 }}>
+        <div><h3 style={{ font: "700 18px var(--txt)", color: "var(--titulo)" }}>Nenhum combinado ainda.</h3><p style={{ color: "var(--suave)" }}>A rotina é a primeira engrenagem. Combine 3 coisas com o time, cada uma com dia, dono e prova.</p></div>
+        <a className="bt" href="#rotina">Combinar a primeira rotina</a>
+      </div></section>
+    );
+  }
+  const faltas = sem.linhas.reduce((n, l) => n + l.faltas, 0);
+  return (
+    <div className="g g-21">
+      <section className="card">
+        <div className="card-h"><h3>Rotina de hoje</h3><a className="lnk" href="#rotina">Ver a semana</a></div>
+        <div className="card-c" style={{ paddingTop: 6 }}>
+          {h.itens.length === 0 && <div className="vazio">Nenhum combinado para hoje.</div>}
+          {h.itens.map((i) => {
+            const [cls, txt] = ESTADO_CHIP[i.estado] ?? ["", i.estado];
+            return <div className="linha" key={i.id}><div className="t"><b>{i.nome}</b><span>{i.donoNome?.split(" ")[0]} · até {i.horario} · {i.prova === "foto" ? "com foto" : "com um toque"}</span></div><span className={"chip " + cls}>{txt}</span></div>;
+          })}
+        </div>
+      </section>
+      <div className="g" style={{ gap: 16 }}>
+        <div className="card kpi"><span className="rot">Aderência da semana</span><span className="v num">{sem.aderencia === null ? "—" : sem.aderencia + "%"}</span><span className="d">O ritmo do livro é 80%</span></div>
+        <div className="card kpi"><span className="rot">Não feitos na semana</span><span className="v num">{faltas}</span><span className="d">Entram na pauta da reunião</span></div>
+      </div>
+    </div>
   );
 }
 
@@ -38,6 +78,7 @@ export function Painel({ nome }: { nome: string }) {
           </div>
           <a className="bt cl" href="#diagnostico">Fazer o diagnóstico</a>
         </section>
+        <RotinaNoPainel />
       </>
     );
   }
@@ -92,6 +133,7 @@ export function Painel({ nome }: { nome: string }) {
           </div>
         </div>
       </section>
+      <RotinaNoPainel />
     </>
   );
 }

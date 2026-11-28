@@ -1,5 +1,6 @@
 // Entradas da API, validadas igual no app e no servidor.
 import { z } from "zod";
+import { ehData, ehHora } from "./datas.js";
 
 const nome = z.string().trim().min(2, "Escreva o nome com pelo menos 2 letras").max(80);
 const email = z.string().trim().toLowerCase().email("E-mail inválido").max(160);
@@ -27,3 +28,20 @@ export const novoTimeSchema = z.object({ nome: z.string().trim().min(2, "Dê um 
 export function primeiroErro(e: z.ZodError): string {
   return e.issues[0]?.message ?? "Dados inválidos";
 }
+
+export const combinadoSchema = z.object({
+  nome: z.string().trim().min(3, "Diga o que precisa acontecer").max(120),
+  donoId: z.number().int().positive("Escolha quem é o dono"),
+  horario: z.string().refine(ehHora, "Horário no formato 07:30"),
+  dias: z.array(z.number().int().min(1).max(7)).min(1, "Escolha pelo menos um dia").max(7).transform((d) => [...new Set(d)].sort()),
+  prova: z.enum(["toque", "foto"]),
+});
+export const combinadoEdicaoSchema = combinadoSchema.partial().extend({ ativo: z.boolean().optional() });
+
+export const execucaoSchema = z.object({
+  combinadoId: z.number().int().positive(),
+  dia: z.string().refine(ehData, "Data inválida"),
+  feito: z.boolean(),
+  arquivoId: z.number().int().positive().optional(),
+  observacao: z.string().trim().max(280).optional(),
+});
