@@ -6,6 +6,7 @@ import { registrarRotasDeConteudo } from "./rotas/conteudo.js";
 import { registrarRotasDeConta } from "./rotas/conta.js";
 import { registrarRotasDoTime } from "./rotas/time.js";
 import { registrarLinkPessoal } from "./rotas/link.js";
+import { registrarRotasDoDiagnostico } from "./rotas/diagnostico.js";
 
 export function criarApp(db: Db | null) {
   const app = express();
@@ -32,8 +33,9 @@ export function criarApp(db: Db | null) {
     registrarRotasDeConta(app, db);
     registrarRotasDoTime(app, db);
     registrarLinkPessoal(app, db);
+    registrarRotasDoDiagnostico(app, db);
   } else {
-    app.use(["/api/conta", "/api/entrar", "/api/eu", "/api/time", "/api/times", "/e"], (_req, res) => {
+    app.use(["/api/conta", "/api/entrar", "/api/eu", "/api/time", "/api/times", "/api/diagnosticos", "/e"], (_req, res) => {
       res.status(503).json({ message: "Banco não configurado (DATABASE_URL)." });
     });
   }

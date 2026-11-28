@@ -43,3 +43,16 @@ describe("diagnóstico", () => {
     expect(maiorDistancia(base, time)).toEqual({ engrenagem: "rotina", diferenca: 8 });
   });
 });
+
+describe("visão do time", async () => {
+  const { mediaDoTime, completo } = await import("../shared/motor");
+  it("só mostra a média com 3 respostas ou mais", () => {
+    expect(mediaDoTime([base, base])).toBeNull();
+    const outro: Resultado = { ...base, rotina: 70 };
+    expect(mediaDoTime([base, base, outro])?.rotina).toBe(58);
+  });
+  it("sabe quando o diagnóstico está completo", () => {
+    expect(completo({ rotina: 10 })).toBe(false);
+    expect(completo(base)).toBe(true);
+  });
+});

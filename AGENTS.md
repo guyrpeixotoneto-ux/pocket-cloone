@@ -10,7 +10,7 @@ código, comentário, commit e texto de tela.
 |---|---|
 | Testes | `npm test` (sem banco, os testes `*.db.test.ts` são pulados) · com banco: `TEST_DATABASE_URL=<banco descartável> npm test` — **o teste apaga o schema public desse banco** |
 | Tipos | `npm run check` |
-| Build | `npm run build` |
+| Build | `npm run build` · **`npm run smoke`** sobe o servidor a partir do `dist/` e confere que responde: rode antes de pedir revisão |
 | Migration nova | mude `shared/schema.ts`, rode `npm run db:generate` e confira o `.sql` gerado |
 | Aplicar migrations | `npm run db:migrate` |
 
@@ -25,6 +25,8 @@ O cliente é uma pessoa. A conta dela é o limite de isolamento: **toda tabela t
 - A pessoa do time que entra pelo link pessoal enxerga só a rotina e as ações dela, e nunca a conta inteira.
 - Registro de outra conta devolve **404**, não 403.
 - O pulso do time (`pulsos`) é anônimo de propósito: não guarde quem respondeu.
+- A gestora nunca vê a nota individual do diagnóstico de ninguém do time. A média só aparece com `MINIMO_PARA_MEDIA_DO_TIME` (3) respostas.
+- JSON importado por código que roda no servidor leva `with { type: "json" }` (o Node exige; o Vite aceita sem). O `npm run smoke` pega quando falta.
 
 ## O método manda no produto
 

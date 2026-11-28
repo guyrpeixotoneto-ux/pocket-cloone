@@ -20,6 +20,12 @@ Registro do que foi decidido com o dono, em 28/11/2026, ao desenhar o protótipo
 - **Começar com outro time** guarda o time anterior (inativo) e invalida os links dele.
 - Limite de **30 pessoas ativas** por time, contando a gestora.
 
+## Diagnóstico (28/11/2026)
+
+- Cada pessoa responde o **próprio** diagnóstico; cada toque fica salvo, dá para parar e voltar.
+- A gestora vê a visão dela e a **média do time**, nunca a nota individual de alguém. A média só aparece com **3 respostas ou mais**, para ninguém ser identificado por exclusão.
+- O resultado usa o diagnóstico concluído mais recente de cada pessoa no time ativo. Concluir e responder de novo abre o próximo ciclo.
+
 ## Em aberto
 
 - **Preço** da assinatura e se há plano anual. A tela mostra "R$ —".

@@ -1,8 +1,8 @@
 // Regras do método, em funções puras. A tela e o servidor usam as mesmas.
 // Fonte: livro "No Ritmo da Excelência" (apêndices A1 e A4) e o Cloone
 // (shared/motorMaturidade.ts, client/src/lib/motorExcelencia.ts).
-import faixasJson from "./conteudo/faixas.json";
-import engrenagensJson from "./conteudo/engrenagens.json";
+import faixasJson from "./conteudo/faixas.json" with { type: "json" };
+import engrenagensJson from "./conteudo/engrenagens.json" with { type: "json" };
 
 export type ChaveEngrenagem = "rotina" | "equipe" | "cliente" | "acoes" | "padrao" | "auditoria" | "meta";
 export const ENGRENAGENS = engrenagensJson.engrenagens as { chave: ChaveEngrenagem; nome: string; cor: string; tese: string; capitulo: number; ordem: number }[];
@@ -54,4 +54,21 @@ export function maiorDistancia(gestor: Resultado, time: Resultado): { engrenagem
     if (Math.abs(d) > Math.abs(melhor.diferenca)) melhor = { engrenagem: e.chave, diferenca: d };
   }
   return melhor;
+}
+
+/**
+ * A visão do time é a média das visões individuais. Só aparece com pelo menos
+ * MINIMO_PARA_MEDIA_DO_TIME respostas: com menos, a gestora deduziria quem respondeu o quê.
+ */
+export const MINIMO_PARA_MEDIA_DO_TIME = 3;
+export function mediaDoTime(resultados: Resultado[]): Resultado | null {
+  if (resultados.length < MINIMO_PARA_MEDIA_DO_TIME) return null;
+  const out = {} as Resultado;
+  for (const e of ENGRENAGENS) out[e.chave] = Math.round(resultados.reduce((s, r) => s + r[e.chave], 0) / resultados.length);
+  return out;
+}
+
+/** Diagnóstico completo: todas as engrenagens com resposta. */
+export function completo(r: Partial<Resultado>): r is Resultado {
+  return ENGRENAGENS.every((e) => typeof r[e.chave] === "number");
 }
