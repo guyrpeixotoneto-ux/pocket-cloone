@@ -14,7 +14,7 @@ export const ROTAS: Rota[] = [
   { chave: "metas", nome: "Meta", grupo: "engrenagens", engrenagem: "meta", pronta: false },
   { chave: "diagnostico", nome: "Diagnóstico", grupo: "metodo", pronta: true },
   { chave: "cartas", nome: "Cartas e missões", grupo: "metodo", pronta: true },
-  { chave: "time", nome: "Time", grupo: "voce", pronta: false },
+  { chave: "time", nome: "Time", grupo: "voce", pronta: true },
   { chave: "avisos", nome: "Avisos", grupo: "voce", pronta: false },
   { chave: "conta", nome: "Conta", grupo: "voce", pronta: false },
 ];

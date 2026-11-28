@@ -7,5 +7,5 @@ export default defineConfig({
   root: "client",
   resolve: { alias: { "@shared": path.resolve(import.meta.dirname, "shared") } },
   build: { outDir: "../dist/client", emptyOutDir: true },
-  server: { proxy: { "/api": "http://localhost:5000" } },
+  server: { proxy: { "/api": "http://localhost:5000", "/e/": "http://localhost:5000" } },
 });

@@ -8,7 +8,7 @@ código, comentário, commit e texto de tela.
 
 | O quê | Comando |
 |---|---|
-| Testes | `npm test` |
+| Testes | `npm test` (sem banco, os testes `*.db.test.ts` são pulados) · com banco: `TEST_DATABASE_URL=<banco descartável> npm test` — **o teste apaga o schema public desse banco** |
 | Tipos | `npm run check` |
 | Build | `npm run build` |
 | Migration nova | mude `shared/schema.ts`, rode `npm run db:generate` e confira o `.sql` gerado |
@@ -19,7 +19,9 @@ código, comentário, commit e texto de tela.
 O cliente é uma pessoa. A conta dela é o limite de isolamento: **toda tabela tem
 `conta_id` e toda consulta filtra por ele**. Não há middleware que faça isso por você.
 
-- A conta vem da sessão, nunca de `req.body`.
+- A conta vem da sessão (`contaDa(req)`), nunca de `req.body`.
+- Rota da gestora usa `exigirGestor`; a pessoa do time tem sessão do tipo `pessoa` e não passa nele.
+- Toda rota nova que lê ou grava por id ganha um caso no teste de isolamento (`tests/conta-e-time.db.test.ts` é o modelo).
 - A pessoa do time que entra pelo link pessoal enxerga só a rotina e as ações dela, e nunca a conta inteira.
 - Registro de outra conta devolve **404**, não 403.
 - O pulso do time (`pulsos`) é anônimo de propósito: não guarde quem respondeu.
